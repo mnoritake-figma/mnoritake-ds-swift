@@ -23,6 +23,7 @@ on:
 
 permissions:
   contents: read
+  issues: write # 画面で付けた接続があれば Issue にする
 
 jobs:
   publish:
@@ -35,6 +36,7 @@ jobs:
           cache: npm
       - run: npm ci --ignore-scripts
       - name: publish
+        id: publish
         env:
           FIGMA_ACCESS_TOKEN: ${{ secrets.FIGMA_ACCESS_TOKEN }}
         run: |
@@ -42,7 +44,19 @@ jobs:
             echo "::notice::FIGMA_ACCESS_TOKEN が無いので公開を飛ばします" | tee -a "$GITHUB_STEP_SUMMARY"
             exit 0
           fi
-          npm run codeconnect:publish -- ${{ inputs.force && '--force' || '' }}
+          set -o pipefail
+          npm run codeconnect:publish -- ${{ inputs.force && '--force' || '' }} 2>&1 | tee publish.log
+      - uses: actions/checkout@v4
+        if: always() && steps.publish.outcome == 'success'
+        with:
+          repository: mnoritake-figma/mnoritake-ds-react
+          path: .ds-sync-hub
+          sparse-checkout: sync
+      - name: 画面で付けた接続を確かめる
+        if: always() && steps.publish.outcome == 'success'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node .ds-sync-hub/sync/scripts/ui-mappings.mjs publish.log
       - name: 照合役に知らせる
         env:
           GH_TOKEN: ${{ secrets.DS_SYNC_DISPATCH_TOKEN }}
