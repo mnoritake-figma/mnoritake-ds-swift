@@ -3,7 +3,7 @@
   "private": true,
   "description": "SwiftUI implementation and Code Connect templates for PULSE / mnoritake DS",
   "scripts": {
-    "codeconnect:parse": "node scripts/swift-code-connect.cjs connect parse --outFile .code-connect/parsed.json --exit-on-unreadable-files",
+    "codeconnect:parse": "node -e \"require('fs').mkdirSync('.code-connect',{recursive:true})\" && node scripts/swift-code-connect.cjs connect parse --outFile .code-connect/parsed.json --exit-on-unreadable-files",
     "codeconnect:validate": "npm run codeconnect:parse && python3 scripts/validate-swift-code-connect.py .code-connect/parsed.json",
     "codeconnect:publish": "node scripts/swift-code-connect.cjs connect publish --exit-on-unreadable-files"
   },
