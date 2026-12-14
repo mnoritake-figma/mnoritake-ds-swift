@@ -1,0 +1,32 @@
+name: ds-sync PR check (SwiftUI)
+
+# テンプレートや部品を触る PR で、Figma のスナップショットと突き合わせる。
+# 照合役（mnoritake-ds-react の sync/）からチェッカーと main 時点の照合結果を取ってきて、
+# 不一致が増えたときだけ落とす（ラチェット）。トークン不要。
+
+on:
+  pull_request:
+    paths:
+      - "code-connect/**"
+      - "Sources/**"
+      - "figma.config.json"
+      - "ds-sync.allow.json"
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: mnoritake-figma/mnoritake-ds-react
+          path: .ds-sync-hub
+          sparse-checkout: sync
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --prefix .ds-sync-hub/sync
+      - run: node .ds-sync-hub/sync/ds-sync.mjs pr-check --platform swift --dir .

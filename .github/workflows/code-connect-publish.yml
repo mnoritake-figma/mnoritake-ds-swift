@@ -1,0 +1,50 @@
+name: Code Connect publish (SwiftUI)
+
+# main に入ったテンプレートを Figma に公開し、照合役に照合し直してもらう。
+# secrets（無ければその手順を飛ばして緑で終わる）:
+#   FIGMA_ACCESS_TOKEN     Code Connect: Write と File content: Read（今は個人トークン。
+#                          Figma CLI タブのプランアクセストークンに差し替えても定義はそのまま）
+#   DS_SYNC_DISPATCH_TOKEN mnoritake-ds-react の Contents: Read and write（repository_dispatch 用）
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "code-connect/**"
+      - "Sources/**"
+      - "figma.config.json"
+      - "ds-sync.allow.json"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - name: publish
+        env:
+          FIGMA_ACCESS_TOKEN: ${{ secrets.FIGMA_ACCESS_TOKEN }}
+        run: |
+          if [ -z "$FIGMA_ACCESS_TOKEN" ]; then
+            echo "::notice::FIGMA_ACCESS_TOKEN が無いので公開を飛ばします" | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          npm run codeconnect:publish
+      - name: 照合役に知らせる
+        env:
+          GH_TOKEN: ${{ secrets.DS_SYNC_DISPATCH_TOKEN }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "::notice::DS_SYNC_DISPATCH_TOKEN が無いので、照合は翌朝の定期実行に任せます" | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          gh api repos/mnoritake-figma/mnoritake-ds-react/dispatches \
+            -f event_type=ds_sync -f "client_payload[source]=${{ github.repository }}@${{ github.sha }}"
