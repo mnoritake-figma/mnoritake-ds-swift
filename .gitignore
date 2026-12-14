@@ -1,0 +1,5 @@
+.build/
+.swiftpm/
+node_modules/
+.code-connect/
+.env

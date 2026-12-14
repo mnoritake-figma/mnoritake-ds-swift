@@ -1,0 +1,3211 @@
+{
+  "components": [
+    {
+      "nodeId": "5:7641",
+      "name": "Examples / Home Page",
+      "component": "PulseExamplesHomePage",
+      "source": "Sources/PulseDS/Generated/PulseExamplesHomePage.swift",
+      "template": "code-connect/components/PulseExamplesHomePage.figma.ts",
+      "properties": [
+        {
+          "name": "Platform",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Mobile",
+            "Desktop"
+          ]
+        }
+      ],
+      "nestedComponentNames": [
+        "Header",
+        "Hero Actions",
+        "Card Grid Testimonials",
+        "Footer"
+      ]
+    },
+    {
+      "nodeId": "5:8263",
+      "name": "Examples/About",
+      "component": "PulseExamplesAbout",
+      "source": "Sources/PulseDS/Generated/PulseExamplesAbout.swift",
+      "template": "code-connect/components/PulseExamplesAbout.figma.ts",
+      "properties": [
+        {
+          "name": "Platform",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Mobile",
+            "Desktop"
+          ]
+        }
+      ],
+      "nestedComponentNames": [
+        "Header",
+        "Hero Basic",
+        "Panel Image Double",
+        "Card Grid Content List",
+        "Card Grid Image",
+        "Footer"
+      ]
+    },
+    {
+      "nodeId": "5:9066",
+      "name": "Examples/Contact Us",
+      "component": "PulseExamplesContactUs",
+      "source": "Sources/PulseDS/Generated/PulseExamplesContactUs.swift",
+      "template": "code-connect/components/PulseExamplesContactUs.figma.ts",
+      "properties": [
+        {
+          "name": "Platform",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Mobile",
+            "Desktop"
+          ]
+        }
+      ],
+      "nestedComponentNames": [
+        "Header",
+        "Hero Form",
+        "Footer"
+      ]
+    },
+    {
+      "nodeId": "5:9385",
+      "name": "Examples/Pricing",
+      "component": "PulseExamplesPricing",
+      "source": "Sources/PulseDS/Generated/PulseExamplesPricing.swift",
+      "template": "code-connect/components/PulseExamplesPricing.figma.ts",
+      "properties": [
+        {
+          "name": "Platform",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Mobile",
+            "Desktop"
+          ]
+        }
+      ],
+      "nestedComponentNames": [
+        "Header",
+        "Hero Basic",
+        "Card Grid Pricing",
+        "Page Accordion",
+        "Footer"
+      ]
+    },
+    {
+      "nodeId": "5:10259",
+      "name": "Examples/Waitlist",
+      "component": "PulseExamplesWaitlist",
+      "source": "Sources/PulseDS/Generated/PulseExamplesWaitlist.swift",
+      "template": "code-connect/components/PulseExamplesWaitlist.figma.ts",
+      "properties": [
+        {
+          "name": "Platform",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Mobile",
+            "Desktop"
+          ]
+        }
+      ],
+      "nestedComponentNames": [
+        "Header",
+        "Hero Newsletter",
+        "Footer"
+      ]
+    },
+    {
+      "nodeId": "5:10507",
+      "name": "Examples/Landing Page",
+      "component": "PulseExamplesLandingPage",
+      "source": "Sources/PulseDS/Generated/PulseExamplesLandingPage.swift",
+      "template": "code-connect/components/PulseExamplesLandingPage.figma.ts",
+      "properties": [
+        {
+          "name": "Platform",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Mobile",
+            "Desktop"
+          ]
+        }
+      ],
+      "nestedComponentNames": [
+        "Header",
+        "Hero Image",
+        "Panel Image Double",
+        "Card Grid Icon",
+        "Footer"
+      ]
+    },
+    {
+      "nodeId": "5:11290",
+      "name": "Examples/Article",
+      "component": "PulseExamplesArticle",
+      "source": "Sources/PulseDS/Generated/PulseExamplesArticle.swift",
+      "template": "code-connect/components/PulseExamplesArticle.figma.ts",
+      "properties": [
+        {
+          "name": "Platform",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Mobile",
+            "Desktop"
+          ]
+        }
+      ],
+      "nestedComponentNames": [
+        "Header",
+        "Hero Basic",
+        "Panel Image Double",
+        "Footer"
+      ]
+    },
+    {
+      "nodeId": "5:11497",
+      "name": "Examples/Shop",
+      "component": "PulseExamplesShop",
+      "source": "Sources/PulseDS/Generated/PulseExamplesShop.swift",
+      "template": "code-connect/components/PulseExamplesShop.figma.ts",
+      "properties": [
+        {
+          "name": "Platform",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Mobile",
+            "Desktop"
+          ]
+        }
+      ],
+      "nestedComponentNames": [
+        "Header",
+        "Page Product Results",
+        "Footer"
+      ]
+    },
+    {
+      "nodeId": "5:12330",
+      "name": "Examples/Product Detail Page",
+      "component": "PulseExamplesProductDetailPage",
+      "source": "Sources/PulseDS/Generated/PulseExamplesProductDetailPage.swift",
+      "template": "code-connect/components/PulseExamplesProductDetailPage.figma.ts",
+      "properties": [
+        {
+          "name": "Platform",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Mobile",
+            "Desktop"
+          ]
+        }
+      ],
+      "nestedComponentNames": [
+        "Header",
+        "Page Product",
+        "Card Grid Reviews",
+        "Page Newsletter",
+        "Footer"
+      ]
+    },
+    {
+      "nodeId": "5:13063",
+      "name": "Examples/Portfolio",
+      "component": "PulseExamplesPortfolio",
+      "source": "Sources/PulseDS/Generated/PulseExamplesPortfolio.swift",
+      "template": "code-connect/components/PulseExamplesPortfolio.figma.ts",
+      "properties": [
+        {
+          "name": "Platform",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Mobile",
+            "Desktop"
+          ]
+        }
+      ],
+      "nestedComponentNames": [
+        "Header",
+        "Hero Basic",
+        "Card Grid Image",
+        "Footer"
+      ]
+    },
+    {
+      "nodeId": "5:13458",
+      "name": "Examples/AI Chat",
+      "component": "PulseExamplesAIChat",
+      "source": "Sources/PulseDS/Generated/PulseExamplesAIChat.swift",
+      "template": "code-connect/components/PulseExamplesAIChat.figma.ts",
+      "properties": [
+        {
+          "name": "Platform",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Desktop",
+            "Mobile"
+          ]
+        }
+      ],
+      "nestedComponentNames": [
+        "Header",
+        "AI Chatbot",
+        "Footer"
+      ]
+    },
+    {
+      "nodeId": "5:13881",
+      "name": "Examples/Slot",
+      "component": "PulseExamplesSlot",
+      "source": "Sources/PulseDS/Generated/PulseExamplesSlot.swift",
+      "template": "code-connect/components/PulseExamplesSlot.figma.ts",
+      "properties": [
+        {
+          "name": "Container",
+          "type": "SLOT"
+        },
+        {
+          "name": "Platform",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Desktop",
+            "Mobile"
+          ]
+        }
+      ],
+      "nestedComponentNames": [
+        "Header",
+        "Footer"
+      ]
+    },
+    {
+      "nodeId": "5:14069",
+      "name": "Accordion Item",
+      "component": "PulseAccordionItem",
+      "source": "Sources/PulseDS/Generated/PulseAccordionItem.swift",
+      "template": "code-connect/components/PulseAccordionItem.figma.ts",
+      "properties": [
+        {
+          "name": "Title",
+          "type": "TEXT"
+        },
+        {
+          "name": "Content",
+          "type": "TEXT"
+        },
+        {
+          "name": "State",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Closed",
+            "Open"
+          ]
+        }
+      ],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "5:14082",
+      "name": "Accordion",
+      "component": "PulseAccordion",
+      "source": "Sources/PulseDS/Generated/PulseAccordion.swift",
+      "template": "code-connect/components/PulseAccordion.figma.ts",
+      "properties": [
+        {
+          "name": "Items",
+          "type": "SLOT"
+        }
+      ],
+      "nestedComponentNames": [
+        "Accordion Item"
+      ]
+    },
+    {
+      "nodeId": "5:14114",
+      "name": "AI Sidebar",
+      "component": "PulseAISidebar",
+      "source": "Sources/PulseDS/Generated/PulseAISidebar.swift",
+      "template": "code-connect/components/PulseAISidebar.figma.ts",
+      "properties": [
+        {
+          "name": "Block",
+          "type": "SLOT"
+        }
+      ],
+      "nestedComponentNames": [
+        "Menu",
+        "Plus circle",
+        "Search",
+        "Avatar"
+      ]
+    },
+    {
+      "nodeId": "5:14146",
+      "name": "AI Chat -> Chat Response",
+      "component": "PulseAIChatChatResponse",
+      "source": "Sources/PulseDS/Generated/PulseAIChatChatResponse.swift",
+      "template": "code-connect/components/PulseAIChatChatResponse.figma.ts",
+      "properties": [],
+      "nestedComponentNames": [
+        "Figma"
+      ]
+    },
+    {
+      "nodeId": "5:14150",
+      "name": "AI Chat -> Code Block",
+      "component": "PulseAIChatCodeBlock",
+      "source": "Sources/PulseDS/Generated/PulseAIChatCodeBlock.swift",
+      "template": "code-connect/components/PulseAIChatCodeBlock.figma.ts",
+      "properties": [
+        {
+          "name": "Code",
+          "type": "SLOT"
+        }
+      ],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "5:14155",
+      "name": "AI -> Conversation",
+      "component": "PulseAIConversation",
+      "source": "Sources/PulseDS/Generated/PulseAIConversation.swift",
+      "template": "code-connect/components/PulseAIConversation.figma.ts",
+      "properties": [
+        {
+          "name": "Content",
+          "type": "SLOT"
+        }
+      ],
+      "nestedComponentNames": [
+        "AI Chat -> User message",
+        "AI Chat -> Chat Response",
+        "AI Chat -> Code Block"
+      ]
+    },
+    {
+      "nodeId": "5:14169",
+      "name": "AI Chat -> User message",
+      "component": "PulseAIChatUserMessage",
+      "source": "Sources/PulseDS/Generated/PulseAIChatUserMessage.swift",
+      "template": "code-connect/components/PulseAIChatUserMessage.figma.ts",
+      "properties": [],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "5:14171",
+      "name": "AI Chat Box",
+      "component": "PulseAIChatBox",
+      "source": "Sources/PulseDS/Generated/PulseAIChatBox.swift",
+      "template": "code-connect/components/PulseAIChatBox.figma.ts",
+      "properties": [
+        {
+          "name": "State",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Default",
+            "Active"
+          ]
+        }
+      ],
+      "nestedComponentNames": [
+        "Icon Button"
+      ]
+    },
+    {
+      "nodeId": "5:14220",
+      "name": "Avatar",
+      "component": "PulseAvatar",
+      "source": "Sources/PulseDS/Generated/PulseAvatar.swift",
+      "template": "code-connect/components/PulseAvatar.figma.ts",
+      "properties": [
+        {
+          "name": "Initials",
+          "type": "TEXT"
+        },
+        {
+          "name": "Type",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Initial",
+            "Image"
+          ]
+        },
+        {
+          "name": "Size",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Large",
+            "Small",
+            "Medium"
+          ]
+        },
+        {
+          "name": "Shape",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Circle",
+            "Square"
+          ]
+        }
+      ],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "5:14245",
+      "name": "Avatar Block",
+      "component": "PulseAvatarBlock",
+      "source": "Sources/PulseDS/Generated/PulseAvatarBlock.swift",
+      "template": "code-connect/components/PulseAvatarBlock.figma.ts",
+      "properties": [
+        {
+          "name": "Title",
+          "type": "TEXT"
+        },
+        {
+          "name": "Description",
+          "type": "TEXT"
+        }
+      ],
+      "nestedComponentNames": [
+        "Avatar"
+      ]
+    },
+    {
+      "nodeId": "5:14251",
+      "name": "Avatar Group",
+      "component": "PulseAvatarGroup",
+      "source": "Sources/PulseDS/Generated/PulseAvatarGroup.swift",
+      "template": "code-connect/components/PulseAvatarGroup.figma.ts",
+      "properties": [
+        {
+          "name": "Show Overflow",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Number",
+          "type": "TEXT"
+        },
+        {
+          "name": "Avatars",
+          "type": "SLOT"
+        },
+        {
+          "name": "Avatars2",
+          "type": "SLOT"
+        },
+        {
+          "name": "Spacing",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Overlap",
+            "Spaced"
+          ]
+        }
+      ],
+      "nestedComponentNames": [
+        "Avatar"
+      ]
+    },
+    {
+      "nodeId": "3:129",
+      "name": "Button",
+      "component": "PulseButton",
+      "source": "Sources/PulseDS/Generated/PulseButton.swift",
+      "template": "code-connect/components/PulseButton.figma.ts",
+      "properties": [
+        {
+          "name": "Label",
+          "type": "TEXT"
+        },
+        {
+          "name": "Icon End",
+          "type": "INSTANCE_SWAP"
+        },
+        {
+          "name": "Has Icon End",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Has Icon Start",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Icon Start",
+          "type": "INSTANCE_SWAP"
+        },
+        {
+          "name": "Variant",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Primary",
+            "Neutral",
+            "Subtle"
+          ]
+        },
+        {
+          "name": "State",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Default",
+            "Hover",
+            "Disabled"
+          ]
+        },
+        {
+          "name": "Size",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Medium",
+            "Small"
+          ]
+        }
+      ],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "5:133",
+      "name": "Icon Button",
+      "component": "PulseIconButton",
+      "source": "Sources/PulseDS/Generated/PulseIconButton.swift",
+      "template": "code-connect/components/PulseIconButton.figma.ts",
+      "properties": [
+        {
+          "name": "Icon",
+          "type": "INSTANCE_SWAP"
+        },
+        {
+          "name": "Variant",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Primary",
+            "Neutral",
+            "Subtle"
+          ]
+        },
+        {
+          "name": "State",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Default",
+            "Hover",
+            "Disabled"
+          ]
+        },
+        {
+          "name": "Size",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Medium",
+            "Small"
+          ]
+        }
+      ],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "5:188",
+      "name": "Button Group",
+      "component": "PulseButtonGroup",
+      "source": "Sources/PulseDS/Generated/PulseButtonGroup.swift",
+      "template": "code-connect/components/PulseButtonGroup.figma.ts",
+      "properties": [
+        {
+          "name": "Button Start",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Button End",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Align",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Justify",
+            "Start",
+            "End",
+            "Center",
+            "Stack"
+          ]
+        }
+      ],
+      "nestedComponentNames": [
+        "Button"
+      ]
+    },
+    {
+      "nodeId": "5:234",
+      "name": "Button Danger",
+      "component": "PulseButtonDanger",
+      "source": "Sources/PulseDS/Generated/PulseButtonDanger.swift",
+      "template": "code-connect/components/PulseButtonDanger.figma.ts",
+      "properties": [
+        {
+          "name": "Label",
+          "type": "TEXT"
+        },
+        {
+          "name": "Icon End",
+          "type": "INSTANCE_SWAP"
+        },
+        {
+          "name": "Has Icon End",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Has Icon Start",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Icon Start",
+          "type": "INSTANCE_SWAP"
+        },
+        {
+          "name": "Variant",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Primary",
+            "Subtle"
+          ]
+        },
+        {
+          "name": "State",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Default",
+            "Hover",
+            "Disabled"
+          ]
+        },
+        {
+          "name": "Size",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Medium",
+            "Small"
+          ]
+        }
+      ],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "20:66",
+      "name": "Icon Button Danger",
+      "component": "PulseIconButtonDanger",
+      "source": "Sources/PulseDS/Generated/PulseIconButtonDanger.swift",
+      "template": "code-connect/components/PulseIconButtonDanger.figma.ts",
+      "properties": [
+        {
+          "name": "Icon",
+          "type": "INSTANCE_SWAP"
+        },
+        {
+          "name": "Variant",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Primary",
+            "Subtle"
+          ]
+        },
+        {
+          "name": "State",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Default",
+            "Hover",
+            "Disabled"
+          ]
+        },
+        {
+          "name": "Size",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Medium",
+            "Small"
+          ]
+        }
+      ],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "5:14397",
+      "name": "Calendar",
+      "component": "PulseCalendar",
+      "source": "Sources/PulseDS/Generated/PulseCalendar.swift",
+      "template": "code-connect/components/PulseCalendar.figma.ts",
+      "properties": [],
+      "nestedComponentNames": [
+        "Icon Button",
+        "Calendar Select Group",
+        "Calendar Button"
+      ]
+    },
+    {
+      "nodeId": "5:14526",
+      "name": "Calendar Button",
+      "component": "PulseCalendarButton",
+      "source": "Sources/PulseDS/Generated/PulseCalendarButton.swift",
+      "template": "code-connect/components/PulseCalendarButton.figma.ts",
+      "properties": [
+        {
+          "name": "Number",
+          "type": "TEXT"
+        },
+        {
+          "name": "State",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Default",
+            "Hover",
+            "Active",
+            "Disabled",
+            "Range",
+            "Range Disabled",
+            "Hidden"
+          ]
+        }
+      ],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "5:14541",
+      "name": "Calendar Select Group",
+      "component": "PulseCalendarSelectGroup",
+      "source": "Sources/PulseDS/Generated/PulseCalendarSelectGroup.swift",
+      "template": "code-connect/components/PulseCalendarSelectGroup.figma.ts",
+      "properties": [],
+      "nestedComponentNames": [
+        "Calendar Month Field",
+        "Calendar Year Field"
+      ]
+    },
+    {
+      "nodeId": "5:14556",
+      "name": "Calendar Month Field",
+      "component": "PulseCalendarMonthField",
+      "source": "Sources/PulseDS/Generated/PulseCalendarMonthField.swift",
+      "template": "code-connect/components/PulseCalendarMonthField.figma.ts",
+      "properties": [
+        {
+          "name": "Has Label",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Label",
+          "type": "TEXT"
+        },
+        {
+          "name": "Open",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Value",
+          "type": "TEXT"
+        }
+      ],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "5:14575",
+      "name": "Calendar Year Field",
+      "component": "PulseCalendarYearField",
+      "source": "Sources/PulseDS/Generated/PulseCalendarYearField.swift",
+      "template": "code-connect/components/PulseCalendarYearField.figma.ts",
+      "properties": [
+        {
+          "name": "Value",
+          "type": "TEXT"
+        }
+      ],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "5:14602",
+      "name": "Card",
+      "component": "PulseCard",
+      "source": "Sources/PulseDS/Generated/PulseCard.swift",
+      "template": "code-connect/components/PulseCard.figma.ts",
+      "properties": [
+        {
+          "name": "Asset",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Button",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Heading",
+          "type": "TEXT"
+        },
+        {
+          "name": "Body",
+          "type": "TEXT"
+        },
+        {
+          "name": "Icon",
+          "type": "INSTANCE_SWAP"
+        },
+        {
+          "name": "Body2",
+          "type": "SLOT"
+        },
+        {
+          "name": "Asset Type",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Icon",
+            "Image"
+          ]
+        },
+        {
+          "name": "Variant",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Stroke",
+            "Default"
+          ]
+        },
+        {
+          "name": "Direction",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Horizontal",
+            "Vertical"
+          ]
+        }
+      ],
+      "nestedComponentNames": [
+        "Button Group"
+      ]
+    },
+    {
+      "nodeId": "5:14703",
+      "name": "Product Info Card",
+      "component": "PulseProductInfoCard",
+      "source": "Sources/PulseDS/Generated/PulseProductInfoCard.swift",
+      "template": "code-connect/components/PulseProductInfoCard.figma.ts",
+      "properties": [
+        {
+          "name": "Show Description",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Body",
+          "type": "SLOT"
+        }
+      ],
+      "nestedComponentNames": [
+        "Text",
+        "Text Strong",
+        "Text Small"
+      ]
+    },
+    {
+      "nodeId": "5:14712",
+      "name": "Testimonial Card",
+      "component": "PulseTestimonialCard",
+      "source": "Sources/PulseDS/Generated/PulseTestimonialCard.swift",
+      "template": "code-connect/components/PulseTestimonialCard.figma.ts",
+      "properties": [],
+      "nestedComponentNames": [
+        "Text Heading",
+        "Avatar Block"
+      ]
+    },
+    {
+      "nodeId": "5:14721",
+      "name": "Stats Card",
+      "component": "PulseStatsCard",
+      "source": "Sources/PulseDS/Generated/PulseStatsCard.swift",
+      "template": "code-connect/components/PulseStatsCard.figma.ts",
+      "properties": [
+        {
+          "name": "Icon",
+          "type": "INSTANCE_SWAP"
+        }
+      ],
+      "nestedComponentNames": [
+        "Text Heading",
+        "Text"
+      ]
+    },
+    {
+      "nodeId": "5:14729",
+      "name": "Review Card",
+      "component": "PulseReviewCard",
+      "source": "Sources/PulseDS/Generated/PulseReviewCard.swift",
+      "template": "code-connect/components/PulseReviewCard.figma.ts",
+      "properties": [],
+      "nestedComponentNames": [
+        "Star",
+        "Text Heading",
+        "Text",
+        "Avatar Block"
+      ]
+    },
+    {
+      "nodeId": "5:14752",
+      "name": "Pricing Card",
+      "component": "PulsePricingCard",
+      "source": "Sources/PulseDS/Generated/PulsePricingCard.swift",
+      "template": "code-connect/components/PulsePricingCard.figma.ts",
+      "properties": [
+        {
+          "name": "Device",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Desktop",
+            "Mobile"
+          ]
+        },
+        {
+          "name": "Variant",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Stroke",
+            "Brand"
+          ]
+        }
+      ],
+      "nestedComponentNames": [
+        "Text Heading",
+        "Text Price",
+        "Text List",
+        "Button"
+      ]
+    },
+    {
+      "nodeId": "5:14867",
+      "name": "Card (Slot)",
+      "component": "PulseCardSlot",
+      "source": "Sources/PulseDS/Generated/PulseCardSlot.swift",
+      "template": "code-connect/components/PulseCardSlot.figma.ts",
+      "properties": [
+        {
+          "name": "Slot",
+          "type": "SLOT"
+        }
+      ],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "5:14893",
+      "name": "Dialog Body",
+      "component": "PulseDialogBody",
+      "source": "Sources/PulseDS/Generated/PulseDialogBody.swift",
+      "template": "code-connect/components/PulseDialogBody.figma.ts",
+      "properties": [
+        {
+          "name": "Dismissible",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Body",
+          "type": "TEXT"
+        },
+        {
+          "name": "Heading",
+          "type": "TEXT"
+        },
+        {
+          "name": "Slot",
+          "type": "SLOT"
+        },
+        {
+          "name": "Slot 2",
+          "type": "SLOT"
+        },
+        {
+          "name": "Type",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Card",
+            "Sheet"
+          ]
+        }
+      ],
+      "nestedComponentNames": [
+        "Button Group",
+        "Icon Button"
+      ]
+    },
+    {
+      "nodeId": "5:14931",
+      "name": "Dialog",
+      "component": "PulseDialog",
+      "source": "Sources/PulseDS/Generated/PulseDialog.swift",
+      "template": "code-connect/components/PulseDialog.figma.ts",
+      "properties": [],
+      "nestedComponentNames": [
+        "Dialog Body"
+      ]
+    },
+    {
+      "nodeId": "6:166",
+      "name": "Checkbox Field",
+      "component": "PulseCheckboxField",
+      "source": "Sources/PulseDS/Generated/PulseCheckboxField.swift",
+      "template": "code-connect/components/PulseCheckboxField.figma.ts",
+      "properties": [
+        {
+          "name": "Has Description",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Description",
+          "type": "TEXT"
+        },
+        {
+          "name": "Label",
+          "type": "TEXT"
+        },
+        {
+          "name": "State",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Default",
+            "Disabled"
+          ]
+        },
+        {
+          "name": "Value Type",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Unchecked",
+            "Checked",
+            "Indeterminate"
+          ]
+        }
+      ],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "6:219",
+      "name": "Date Picker Field",
+      "component": "PulseDatePickerField",
+      "source": "Sources/PulseDS/Generated/PulseDatePickerField.swift",
+      "template": "code-connect/components/PulseDatePickerField.figma.ts",
+      "properties": [
+        {
+          "name": "Has Label",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Has Error",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Label",
+          "type": "TEXT"
+        },
+        {
+          "name": "Error",
+          "type": "TEXT"
+        },
+        {
+          "name": "Description",
+          "type": "TEXT"
+        },
+        {
+          "name": "Has Description",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Value",
+          "type": "TEXT"
+        },
+        {
+          "name": "State",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Default",
+            "Error",
+            "Disabled"
+          ]
+        },
+        {
+          "name": "Value Type",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Default",
+            "Placeholder"
+          ]
+        }
+      ],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "6:264",
+      "name": "Date Input Field",
+      "component": "PulseDateInputField",
+      "source": "Sources/PulseDS/Generated/PulseDateInputField.swift",
+      "template": "code-connect/components/PulseDateInputField.figma.ts",
+      "properties": [
+        {
+          "name": "Has Label",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Has Error",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Label",
+          "type": "TEXT"
+        },
+        {
+          "name": "Error",
+          "type": "TEXT"
+        },
+        {
+          "name": "Description",
+          "type": "TEXT"
+        },
+        {
+          "name": "Has Description",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Day",
+          "type": "TEXT"
+        },
+        {
+          "name": "Month",
+          "type": "TEXT"
+        },
+        {
+          "name": "Year",
+          "type": "TEXT"
+        },
+        {
+          "name": "State",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Default",
+            "Error",
+            "Disabled"
+          ]
+        },
+        {
+          "name": "Value Type",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Default",
+            "Placeholder"
+          ]
+        }
+      ],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "6:327",
+      "name": "Input Field",
+      "component": "PulseInputField",
+      "source": "Sources/PulseDS/Generated/PulseInputField.swift",
+      "template": "code-connect/components/PulseInputField.figma.ts",
+      "properties": [
+        {
+          "name": "Has Label",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Has Error",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Label",
+          "type": "TEXT"
+        },
+        {
+          "name": "Error",
+          "type": "TEXT"
+        },
+        {
+          "name": "Has Description",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Description",
+          "type": "TEXT"
+        },
+        {
+          "name": "Value",
+          "type": "TEXT"
+        },
+        {
+          "name": "State",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Disabled",
+            "Default",
+            "Error"
+          ]
+        },
+        {
+          "name": "Value Type",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Default",
+            "Placeholder"
+          ]
+        }
+      ],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "6:364",
+      "name": "Radio Field",
+      "component": "PulseRadioField",
+      "source": "Sources/PulseDS/Generated/PulseRadioField.swift",
+      "template": "code-connect/components/PulseRadioField.figma.ts",
+      "properties": [
+        {
+          "name": "Has Description",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Description",
+          "type": "TEXT"
+        },
+        {
+          "name": "Label",
+          "type": "TEXT"
+        },
+        {
+          "name": "State",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Default",
+            "Disabled"
+          ]
+        },
+        {
+          "name": "Value Type",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Unchecked",
+            "Checked"
+          ]
+        }
+      ],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "6:397",
+      "name": "Select Field",
+      "component": "PulseSelectField",
+      "source": "Sources/PulseDS/Generated/PulseSelectField.swift",
+      "template": "code-connect/components/PulseSelectField.figma.ts",
+      "properties": [
+        {
+          "name": "Has Label",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Has Error",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Label",
+          "type": "TEXT"
+        },
+        {
+          "name": "Error",
+          "type": "TEXT"
+        },
+        {
+          "name": "Open",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Description",
+          "type": "TEXT"
+        },
+        {
+          "name": "Has Description",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Value",
+          "type": "TEXT"
+        },
+        {
+          "name": "State",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Default",
+            "Error",
+            "Disabled"
+          ]
+        },
+        {
+          "name": "Value Type",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Default",
+            "Placeholder"
+          ]
+        }
+      ],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "6:466",
+      "name": "Search",
+      "component": "PulseSearch",
+      "source": "Sources/PulseDS/Generated/PulseSearch.swift",
+      "template": "code-connect/components/PulseSearch.figma.ts",
+      "properties": [
+        {
+          "name": "Value",
+          "type": "TEXT"
+        },
+        {
+          "name": "State",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Default",
+            "Disabled"
+          ]
+        },
+        {
+          "name": "Value Type",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Filled",
+            "Placeholder"
+          ]
+        }
+      ],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "6:483",
+      "name": "Slider Field",
+      "component": "PulseSliderField",
+      "source": "Sources/PulseDS/Generated/PulseSliderField.swift",
+      "template": "code-connect/components/PulseSliderField.figma.ts",
+      "properties": [
+        {
+          "name": "Label",
+          "type": "TEXT"
+        },
+        {
+          "name": "Description",
+          "type": "TEXT"
+        },
+        {
+          "name": "Has Label",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Has Description",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "State",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Default",
+            "Disabled"
+          ]
+        }
+      ],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "6:508",
+      "name": "Switch Field",
+      "component": "PulseSwitchField",
+      "source": "Sources/PulseDS/Generated/PulseSwitchField.swift",
+      "template": "code-connect/components/PulseSwitchField.figma.ts",
+      "properties": [
+        {
+          "name": "Description",
+          "type": "TEXT"
+        },
+        {
+          "name": "Has Label",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Label",
+          "type": "TEXT"
+        },
+        {
+          "name": "Has Description",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "State",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Disabled",
+            "Default"
+          ]
+        },
+        {
+          "name": "Value Type",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Unchecked",
+            "Checked"
+          ]
+        }
+      ],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "6:533",
+      "name": "Textarea Field",
+      "component": "PulseTextareaField",
+      "source": "Sources/PulseDS/Generated/PulseTextareaField.swift",
+      "template": "code-connect/components/PulseTextareaField.figma.ts",
+      "properties": [
+        {
+          "name": "Has Label",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Has Error",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Label",
+          "type": "TEXT"
+        },
+        {
+          "name": "Error",
+          "type": "TEXT"
+        },
+        {
+          "name": "Description",
+          "type": "TEXT"
+        },
+        {
+          "name": "Has Description",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Value",
+          "type": "TEXT"
+        },
+        {
+          "name": "State",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Default",
+            "Error",
+            "Disabled"
+          ]
+        },
+        {
+          "name": "Value Type",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Default",
+            "Placeholder"
+          ]
+        }
+      ],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "12:22",
+      "name": "Radio Group",
+      "component": "PulseRadioGroup",
+      "source": "Sources/PulseDS/Generated/PulseRadioGroup.swift",
+      "template": "code-connect/components/PulseRadioGroup.figma.ts",
+      "properties": [],
+      "nestedComponentNames": [
+        "Radio Field"
+      ]
+    },
+    {
+      "nodeId": "12:47",
+      "name": "Checkbox Group",
+      "component": "PulseCheckboxGroup",
+      "source": "Sources/PulseDS/Generated/PulseCheckboxGroup.swift",
+      "template": "code-connect/components/PulseCheckboxGroup.figma.ts",
+      "properties": [],
+      "nestedComponentNames": [
+        "Checkbox Field"
+      ]
+    },
+    {
+      "nodeId": "7:53",
+      "name": "Menu",
+      "component": "PulseMenu",
+      "source": "Sources/PulseDS/Generated/PulseMenu.swift",
+      "template": "code-connect/components/PulseMenu.figma.ts",
+      "properties": [
+        {
+          "name": "Slot",
+          "type": "SLOT"
+        }
+      ],
+      "nestedComponentNames": [
+        "Menu Separator",
+        "Menu Item"
+      ]
+    },
+    {
+      "nodeId": "7:111",
+      "name": "Menu Header",
+      "component": "PulseMenuHeader",
+      "source": "Sources/PulseDS/Generated/PulseMenuHeader.swift",
+      "template": "code-connect/components/PulseMenuHeader.figma.ts",
+      "properties": [],
+      "nestedComponentNames": [
+        "Text Small",
+        "Text Strong"
+      ]
+    },
+    {
+      "nodeId": "7:116",
+      "name": "Menu Heading",
+      "component": "PulseMenuHeading",
+      "source": "Sources/PulseDS/Generated/PulseMenuHeading.swift",
+      "template": "code-connect/components/PulseMenuHeading.figma.ts",
+      "properties": [],
+      "nestedComponentNames": [
+        "Text Strong"
+      ]
+    },
+    {
+      "nodeId": "7:119",
+      "name": "Menu Separator",
+      "component": "PulseMenuSeparator",
+      "source": "Sources/PulseDS/Generated/PulseMenuSeparator.swift",
+      "template": "code-connect/components/PulseMenuSeparator.figma.ts",
+      "properties": [],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "7:121",
+      "name": "Menu Item",
+      "component": "PulseMenuItem",
+      "source": "Sources/PulseDS/Generated/PulseMenuItem.swift",
+      "template": "code-connect/components/PulseMenuItem.figma.ts",
+      "properties": [
+        {
+          "name": "Has Description",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Has Icon",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Icon",
+          "type": "INSTANCE_SWAP"
+        },
+        {
+          "name": "Has Shortcut",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Label",
+          "type": "TEXT"
+        },
+        {
+          "name": "Description",
+          "type": "TEXT"
+        },
+        {
+          "name": "State",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Default",
+            "Hover",
+            "Disabled"
+          ]
+        }
+      ],
+      "nestedComponentNames": [
+        "Menu Shortcut"
+      ]
+    },
+    {
+      "nodeId": "12:128",
+      "name": "Menu Shortcut",
+      "component": "PulseMenuShortcut",
+      "source": "Sources/PulseDS/Generated/PulseMenuShortcut.swift",
+      "template": "code-connect/components/PulseMenuShortcut.figma.ts",
+      "properties": [
+        {
+          "name": "Shortcut",
+          "type": "TEXT"
+        }
+      ],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "7:206",
+      "name": "Navigation Button",
+      "component": "PulseNavigationButton",
+      "source": "Sources/PulseDS/Generated/PulseNavigationButton.swift",
+      "template": "code-connect/components/PulseNavigationButton.figma.ts",
+      "properties": [
+        {
+          "name": "Label",
+          "type": "TEXT"
+        },
+        {
+          "name": "Icon",
+          "type": "INSTANCE_SWAP"
+        },
+        {
+          "name": "Has Icon",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Has Label",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "State",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Default",
+            "Hover",
+            "Active"
+          ]
+        },
+        {
+          "name": "Direction",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Column",
+            "Row"
+          ]
+        },
+        {
+          "name": "Type",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Small",
+            "Medium"
+          ]
+        }
+      ],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "7:255",
+      "name": "Navigation Button List",
+      "component": "PulseNavigationButtonList",
+      "source": "Sources/PulseDS/Generated/PulseNavigationButtonList.swift",
+      "template": "code-connect/components/PulseNavigationButtonList.figma.ts",
+      "properties": [
+        {
+          "name": "Link 2",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Link 5",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Link 4",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Link 3",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Link 1",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Slot",
+          "type": "SLOT"
+        },
+        {
+          "name": "Direction",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Row",
+            "Column"
+          ]
+        }
+      ],
+      "nestedComponentNames": [
+        "Navigation Button"
+      ]
+    },
+    {
+      "nodeId": "7:304",
+      "name": "Navigation Pill List",
+      "component": "PulseNavigationPillList",
+      "source": "Sources/PulseDS/Generated/PulseNavigationPillList.swift",
+      "template": "code-connect/components/PulseNavigationPillList.figma.ts",
+      "properties": [
+        {
+          "name": "Link 6",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Link 2",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Link 5",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Link 4",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Link 3",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Link 1",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Link 7",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Slot",
+          "type": "SLOT"
+        },
+        {
+          "name": "Slot 2",
+          "type": "SLOT"
+        },
+        {
+          "name": "Direction",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Row",
+            "Column"
+          ]
+        }
+      ],
+      "nestedComponentNames": [
+        "Navigation Pill"
+      ]
+    },
+    {
+      "nodeId": "7:335",
+      "name": "Navigation Pill",
+      "component": "PulseNavigationPill",
+      "source": "Sources/PulseDS/Generated/PulseNavigationPill.swift",
+      "template": "code-connect/components/PulseNavigationPill.figma.ts",
+      "properties": [
+        {
+          "name": "Label",
+          "type": "TEXT"
+        },
+        {
+          "name": "State",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Default",
+            "Active",
+            "Hover"
+          ]
+        }
+      ],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "7:449",
+      "name": "Notification",
+      "component": "PulseNotification",
+      "source": "Sources/PulseDS/Generated/PulseNotification.swift",
+      "template": "code-connect/components/PulseNotification.figma.ts",
+      "properties": [
+        {
+          "name": "Dismissible",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Icon",
+          "type": "INSTANCE_SWAP"
+        },
+        {
+          "name": "Has Icon",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Has Button",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Title",
+          "type": "TEXT"
+        },
+        {
+          "name": "Body",
+          "type": "TEXT"
+        },
+        {
+          "name": "Title2",
+          "type": "SLOT"
+        },
+        {
+          "name": "Variant",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Message",
+            "Alert"
+          ]
+        }
+      ],
+      "nestedComponentNames": [
+        "Info",
+        "Button",
+        "Icon Button",
+        "Icon Button Danger"
+      ]
+    },
+    {
+      "nodeId": "7:530",
+      "name": "Pagination",
+      "component": "PulsePagination",
+      "source": "Sources/PulseDS/Generated/PulsePagination.swift",
+      "template": "code-connect/components/PulsePagination.figma.ts",
+      "properties": [],
+      "nestedComponentNames": [
+        "Pagination Previous",
+        "Pagination List",
+        "Pagination Next"
+      ]
+    },
+    {
+      "nodeId": "7:561",
+      "name": "Pagination Gap",
+      "component": "PulsePaginationGap",
+      "source": "Sources/PulseDS/Generated/PulsePaginationGap.swift",
+      "template": "code-connect/components/PulsePaginationGap.figma.ts",
+      "properties": [],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "7:563",
+      "name": "Pagination Next",
+      "component": "PulsePaginationNext",
+      "source": "Sources/PulseDS/Generated/PulsePaginationNext.swift",
+      "template": "code-connect/components/PulsePaginationNext.figma.ts",
+      "properties": [
+        {
+          "name": "State",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Default",
+            "Hover",
+            "Disabled"
+          ]
+        }
+      ],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "7:576",
+      "name": "Pagination Previous",
+      "component": "PulsePaginationPrevious",
+      "source": "Sources/PulseDS/Generated/PulsePaginationPrevious.swift",
+      "template": "code-connect/components/PulsePaginationPrevious.figma.ts",
+      "properties": [
+        {
+          "name": "State",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Default",
+            "Hover",
+            "Disabled"
+          ]
+        }
+      ],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "7:589",
+      "name": "Pagination Page",
+      "component": "PulsePaginationPage",
+      "source": "Sources/PulseDS/Generated/PulsePaginationPage.swift",
+      "template": "code-connect/components/PulsePaginationPage.figma.ts",
+      "properties": [
+        {
+          "name": "Number",
+          "type": "TEXT"
+        },
+        {
+          "name": "State",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Default",
+            "Hover",
+            "Current",
+            "Current Hover"
+          ]
+        }
+      ],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "7:598",
+      "name": "Pagination List",
+      "component": "PulsePaginationList",
+      "source": "Sources/PulseDS/Generated/PulsePaginationList.swift",
+      "template": "code-connect/components/PulsePaginationList.figma.ts",
+      "properties": [
+        {
+          "name": "Slot",
+          "type": "SLOT"
+        }
+      ],
+      "nestedComponentNames": [
+        "Pagination Page",
+        "Pagination Gap"
+      ]
+    },
+    {
+      "nodeId": "7:631",
+      "name": "Tab",
+      "component": "PulseTab",
+      "source": "Sources/PulseDS/Generated/PulseTab.swift",
+      "template": "code-connect/components/PulseTab.figma.ts",
+      "properties": [
+        {
+          "name": "Label",
+          "type": "TEXT"
+        },
+        {
+          "name": "State",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Default",
+            "Hover"
+          ]
+        },
+        {
+          "name": "Active",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Off",
+            "On"
+          ]
+        }
+      ],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "7:640",
+      "name": "Tabs",
+      "component": "PulseTabs",
+      "source": "Sources/PulseDS/Generated/PulseTabs.swift",
+      "template": "code-connect/components/PulseTabs.figma.ts",
+      "properties": [
+        {
+          "name": "Slot",
+          "type": "SLOT"
+        }
+      ],
+      "nestedComponentNames": [
+        "Tab"
+      ]
+    },
+    {
+      "nodeId": "7:654",
+      "name": "Tag",
+      "component": "PulseTag",
+      "source": "Sources/PulseDS/Generated/PulseTag.swift",
+      "template": "code-connect/components/PulseTag.figma.ts",
+      "properties": [
+        {
+          "name": "Removable",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Label",
+          "type": "TEXT"
+        },
+        {
+          "name": "Scheme",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Brand",
+            "Neutral",
+            "Positive",
+            "Danger",
+            "Warning"
+          ]
+        },
+        {
+          "name": "State",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Default",
+            "Hover"
+          ]
+        },
+        {
+          "name": "Variant",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Primary",
+            "Secondary"
+          ]
+        }
+      ],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "7:735",
+      "name": "Tag Toggle Group",
+      "component": "PulseTagToggleGroup",
+      "source": "Sources/PulseDS/Generated/PulseTagToggleGroup.swift",
+      "template": "code-connect/components/PulseTagToggleGroup.figma.ts",
+      "properties": [
+        {
+          "name": "Slot",
+          "type": "SLOT"
+        }
+      ],
+      "nestedComponentNames": [
+        "Tag Toggle"
+      ]
+    },
+    {
+      "nodeId": "7:754",
+      "name": "Tag Toggle",
+      "component": "PulseTagToggle",
+      "source": "Sources/PulseDS/Generated/PulseTagToggle.swift",
+      "template": "code-connect/components/PulseTagToggle.figma.ts",
+      "properties": [
+        {
+          "name": "Show Icon",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Icon",
+          "type": "INSTANCE_SWAP"
+        },
+        {
+          "name": "Label",
+          "type": "TEXT"
+        },
+        {
+          "name": "State",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Off",
+            "On"
+          ]
+        }
+      ],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "7:779",
+      "name": "Text Content Heading",
+      "component": "PulseTextContentHeading",
+      "source": "Sources/PulseDS/Generated/PulseTextContentHeading.swift",
+      "template": "code-connect/components/PulseTextContentHeading.figma.ts",
+      "properties": [
+        {
+          "name": "Has Subheading",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Heading",
+          "type": "TEXT"
+        },
+        {
+          "name": "Subheading",
+          "type": "TEXT"
+        },
+        {
+          "name": "Align",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Start",
+            "Center"
+          ]
+        }
+      ],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "7:786",
+      "name": "Text Content Title",
+      "component": "PulseTextContentTitle",
+      "source": "Sources/PulseDS/Generated/PulseTextContentTitle.swift",
+      "template": "code-connect/components/PulseTextContentTitle.figma.ts",
+      "properties": [
+        {
+          "name": "Subtitle",
+          "type": "TEXT"
+        },
+        {
+          "name": "Has Subtitle",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Title",
+          "type": "TEXT"
+        },
+        {
+          "name": "Align",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Start",
+            "Center"
+          ]
+        }
+      ],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "7:793",
+      "name": "Text Link List",
+      "component": "PulseTextLinkList",
+      "source": "Sources/PulseDS/Generated/PulseTextLinkList.swift",
+      "template": "code-connect/components/PulseTextLinkList.figma.ts",
+      "properties": [
+        {
+          "name": "Has Title",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Slot",
+          "type": "SLOT"
+        },
+        {
+          "name": "Density",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Default",
+            "Tight"
+          ]
+        }
+      ],
+      "nestedComponentNames": [
+        "Text Strong",
+        "Text Link List Item"
+      ]
+    },
+    {
+      "nodeId": "7:832",
+      "name": "Text List",
+      "component": "PulseTextList",
+      "source": "Sources/PulseDS/Generated/PulseTextList.swift",
+      "template": "code-connect/components/PulseTextList.figma.ts",
+      "properties": [
+        {
+          "name": "Has Title",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Slot",
+          "type": "SLOT"
+        },
+        {
+          "name": "Density",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Default",
+            "Tight"
+          ]
+        }
+      ],
+      "nestedComponentNames": [
+        "Text List Item"
+      ]
+    },
+    {
+      "nodeId": "7:869",
+      "name": "Text Price",
+      "component": "PulseTextPrice",
+      "source": "Sources/PulseDS/Generated/PulseTextPrice.swift",
+      "template": "code-connect/components/PulseTextPrice.figma.ts",
+      "properties": [
+        {
+          "name": "Price",
+          "type": "TEXT"
+        },
+        {
+          "name": "Label",
+          "type": "TEXT"
+        },
+        {
+          "name": "Currency",
+          "type": "TEXT"
+        },
+        {
+          "name": "Has Label",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Size",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Large",
+            "Small"
+          ]
+        }
+      ],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "7:880",
+      "name": "Text Small",
+      "component": "PulseTextSmall",
+      "source": "Sources/PulseDS/Generated/PulseTextSmall.swift",
+      "template": "code-connect/components/PulseTextSmall.figma.ts",
+      "properties": [
+        {
+          "name": "Text",
+          "type": "TEXT"
+        }
+      ],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "7:882",
+      "name": "Text Code",
+      "component": "PulseTextCode",
+      "source": "Sources/PulseDS/Generated/PulseTextCode.swift",
+      "template": "code-connect/components/PulseTextCode.figma.ts",
+      "properties": [
+        {
+          "name": "Text",
+          "type": "TEXT"
+        }
+      ],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "7:884",
+      "name": "Text Strong",
+      "component": "PulseTextStrong",
+      "source": "Sources/PulseDS/Generated/PulseTextStrong.swift",
+      "template": "code-connect/components/PulseTextStrong.figma.ts",
+      "properties": [
+        {
+          "name": "Text",
+          "type": "TEXT"
+        }
+      ],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "7:886",
+      "name": "Text Link",
+      "component": "PulseTextLink",
+      "source": "Sources/PulseDS/Generated/PulseTextLink.swift",
+      "template": "code-connect/components/PulseTextLink.figma.ts",
+      "properties": [
+        {
+          "name": "Text",
+          "type": "TEXT"
+        }
+      ],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "7:888",
+      "name": "Text Emphasis",
+      "component": "PulseTextEmphasis",
+      "source": "Sources/PulseDS/Generated/PulseTextEmphasis.swift",
+      "template": "code-connect/components/PulseTextEmphasis.figma.ts",
+      "properties": [
+        {
+          "name": "Text",
+          "type": "TEXT"
+        }
+      ],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "7:890",
+      "name": "Text",
+      "component": "PulseText",
+      "source": "Sources/PulseDS/Generated/PulseText.swift",
+      "template": "code-connect/components/PulseText.figma.ts",
+      "properties": [
+        {
+          "name": "Text",
+          "type": "TEXT"
+        }
+      ],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "7:892",
+      "name": "Text Subheading",
+      "component": "PulseTextSubheading",
+      "source": "Sources/PulseDS/Generated/PulseTextSubheading.swift",
+      "template": "code-connect/components/PulseTextSubheading.figma.ts",
+      "properties": [
+        {
+          "name": "Text",
+          "type": "TEXT"
+        }
+      ],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "7:894",
+      "name": "Text Heading",
+      "component": "PulseTextHeading",
+      "source": "Sources/PulseDS/Generated/PulseTextHeading.swift",
+      "template": "code-connect/components/PulseTextHeading.figma.ts",
+      "properties": [
+        {
+          "name": "Text",
+          "type": "TEXT"
+        }
+      ],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "7:896",
+      "name": "Text Subtitle",
+      "component": "PulseTextSubtitle",
+      "source": "Sources/PulseDS/Generated/PulseTextSubtitle.swift",
+      "template": "code-connect/components/PulseTextSubtitle.figma.ts",
+      "properties": [
+        {
+          "name": "Text",
+          "type": "TEXT"
+        }
+      ],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "7:898",
+      "name": "Text Title Page",
+      "component": "PulseTextTitlePage",
+      "source": "Sources/PulseDS/Generated/PulseTextTitlePage.swift",
+      "template": "code-connect/components/PulseTextTitlePage.figma.ts",
+      "properties": [
+        {
+          "name": "Text",
+          "type": "TEXT"
+        }
+      ],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "7:900",
+      "name": "Text Title Hero",
+      "component": "PulseTextTitleHero",
+      "source": "Sources/PulseDS/Generated/PulseTextTitleHero.swift",
+      "template": "code-connect/components/PulseTextTitleHero.figma.ts",
+      "properties": [
+        {
+          "name": "Text",
+          "type": "TEXT"
+        }
+      ],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "7:902",
+      "name": "Text List Item",
+      "component": "PulseTextListItem",
+      "source": "Sources/PulseDS/Generated/PulseTextListItem.swift",
+      "template": "code-connect/components/PulseTextListItem.figma.ts",
+      "properties": [
+        {
+          "name": "Text",
+          "type": "TEXT"
+        }
+      ],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "7:904",
+      "name": "Text Link List Item",
+      "component": "PulseTextLinkListItem",
+      "source": "Sources/PulseDS/Generated/PulseTextLinkListItem.swift",
+      "template": "code-connect/components/PulseTextLinkListItem.figma.ts",
+      "properties": [
+        {
+          "name": "Text",
+          "type": "TEXT"
+        }
+      ],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "7:931",
+      "name": "Tooltip",
+      "component": "PulseTooltip",
+      "source": "Sources/PulseDS/Generated/PulseTooltip.swift",
+      "template": "code-connect/components/PulseTooltip.figma.ts",
+      "properties": [
+        {
+          "name": "Title",
+          "type": "TEXT"
+        },
+        {
+          "name": "Body",
+          "type": "TEXT"
+        },
+        {
+          "name": "Has Body",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Slot",
+          "type": "SLOT"
+        },
+        {
+          "name": "Placement",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Top",
+            "Left",
+            "Right",
+            "Bottom"
+          ]
+        }
+      ],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "7:1012",
+      "name": "Form Register",
+      "component": "PulseFormRegister",
+      "source": "Sources/PulseDS/Generated/PulseFormRegister.swift",
+      "template": "code-connect/components/PulseFormRegister.figma.ts",
+      "properties": [],
+      "nestedComponentNames": [
+        "Input Field",
+        "Checkbox Field",
+        "Button Group"
+      ]
+    },
+    {
+      "nodeId": "7:1044",
+      "name": "Form Log In",
+      "component": "PulseFormLogIn",
+      "source": "Sources/PulseDS/Generated/PulseFormLogIn.swift",
+      "template": "code-connect/components/PulseFormLogIn.figma.ts",
+      "properties": [],
+      "nestedComponentNames": [
+        "Input Field",
+        "Button Group",
+        "Text Link"
+      ]
+    },
+    {
+      "nodeId": "7:1065",
+      "name": "Form Newsletter",
+      "component": "PulseFormNewsletter",
+      "source": "Sources/PulseDS/Generated/PulseFormNewsletter.swift",
+      "template": "code-connect/components/PulseFormNewsletter.figma.ts",
+      "properties": [],
+      "nestedComponentNames": [
+        "Input Field",
+        "Button"
+      ]
+    },
+    {
+      "nodeId": "7:1076",
+      "name": "Form Contact",
+      "component": "PulseFormContact",
+      "source": "Sources/PulseDS/Generated/PulseFormContact.swift",
+      "template": "code-connect/components/PulseFormContact.figma.ts",
+      "properties": [],
+      "nestedComponentNames": [
+        "Input Field",
+        "Textarea Field",
+        "Button Group"
+      ]
+    },
+    {
+      "nodeId": "7:1108",
+      "name": "Form Shipping",
+      "component": "PulseFormShipping",
+      "source": "Sources/PulseDS/Generated/PulseFormShipping.swift",
+      "template": "code-connect/components/PulseFormShipping.figma.ts",
+      "properties": [],
+      "nestedComponentNames": [
+        "Text",
+        "Input Field",
+        "Select Field",
+        "Textarea Field",
+        "Checkbox Field",
+        "Button Group"
+      ]
+    },
+    {
+      "nodeId": "7:1150",
+      "name": "Form (Slot)",
+      "component": "PulseFormSlot",
+      "source": "Sources/PulseDS/Generated/PulseFormSlot.swift",
+      "template": "code-connect/components/PulseFormSlot.figma.ts",
+      "properties": [
+        {
+          "name": "Slot",
+          "type": "SLOT"
+        }
+      ],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "7:1152",
+      "name": "Form Forgot Password",
+      "component": "PulseFormForgotPassword",
+      "source": "Sources/PulseDS/Generated/PulseFormForgotPassword.swift",
+      "template": "code-connect/components/PulseFormForgotPassword.figma.ts",
+      "properties": [],
+      "nestedComponentNames": [
+        "Input Field",
+        "Button Group"
+      ]
+    },
+    {
+      "nodeId": "7:1174",
+      "name": "Card Grid Icon",
+      "component": "PulseCardGridIcon",
+      "source": "Sources/PulseDS/Generated/PulseCardGridIcon.swift",
+      "template": "code-connect/components/PulseCardGridIcon.figma.ts",
+      "properties": [
+        {
+          "name": "Cards",
+          "type": "SLOT"
+        },
+        {
+          "name": "Platform",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Desktop",
+            "Mobile"
+          ]
+        }
+      ],
+      "nestedComponentNames": [
+        "Text Content Heading",
+        "Card"
+      ]
+    },
+    {
+      "nodeId": "7:1282",
+      "name": "Card Grid Image",
+      "component": "PulseCardGridImage",
+      "source": "Sources/PulseDS/Generated/PulseCardGridImage.swift",
+      "template": "code-connect/components/PulseCardGridImage.figma.ts",
+      "properties": [
+        {
+          "name": "Slot",
+          "type": "SLOT"
+        },
+        {
+          "name": "Platform",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Desktop",
+            "Mobile"
+          ]
+        }
+      ],
+      "nestedComponentNames": [
+        "Text Content Heading",
+        "Card"
+      ]
+    },
+    {
+      "nodeId": "7:1381",
+      "name": "Card Grid Content List",
+      "component": "PulseCardGridContentList",
+      "source": "Sources/PulseDS/Generated/PulseCardGridContentList.swift",
+      "template": "code-connect/components/PulseCardGridContentList.figma.ts",
+      "properties": [
+        {
+          "name": "Cards",
+          "type": "SLOT"
+        },
+        {
+          "name": "Platform",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Desktop",
+            "Mobile"
+          ]
+        }
+      ],
+      "nestedComponentNames": [
+        "Text Content Heading",
+        "Card"
+      ]
+    },
+    {
+      "nodeId": "7:1474",
+      "name": "Card Grid Pricing",
+      "component": "PulseCardGridPricing",
+      "source": "Sources/PulseDS/Generated/PulseCardGridPricing.swift",
+      "template": "code-connect/components/PulseCardGridPricing.figma.ts",
+      "properties": [
+        {
+          "name": "Card Grid",
+          "type": "SLOT"
+        },
+        {
+          "name": "Platform",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Desktop",
+            "Mobile"
+          ]
+        }
+      ],
+      "nestedComponentNames": [
+        "Navigation Pill List",
+        "Pricing Card"
+      ]
+    },
+    {
+      "nodeId": "7:1763",
+      "name": "Card Grid Testimonials",
+      "component": "PulseCardGridTestimonials",
+      "source": "Sources/PulseDS/Generated/PulseCardGridTestimonials.swift",
+      "template": "code-connect/components/PulseCardGridTestimonials.figma.ts",
+      "properties": [
+        {
+          "name": "Card Grid",
+          "type": "SLOT"
+        },
+        {
+          "name": "Platform",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Desktop",
+            "Mobile"
+          ]
+        }
+      ],
+      "nestedComponentNames": [
+        "Text Content Heading",
+        "Testimonial Card"
+      ]
+    },
+    {
+      "nodeId": "7:1889",
+      "name": "Card Grid Reviews",
+      "component": "PulseCardGridReviews",
+      "source": "Sources/PulseDS/Generated/PulseCardGridReviews.swift",
+      "template": "code-connect/components/PulseCardGridReviews.figma.ts",
+      "properties": [
+        {
+          "name": "Platform",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Desktop",
+            "Mobile"
+          ]
+        }
+      ],
+      "nestedComponentNames": [
+        "Text Heading",
+        "Review Card"
+      ]
+    },
+    {
+      "nodeId": "7:2048",
+      "name": "Page Accordion",
+      "component": "PulsePageAccordion",
+      "source": "Sources/PulseDS/Generated/PulsePageAccordion.swift",
+      "template": "code-connect/components/PulsePageAccordion.figma.ts",
+      "properties": [
+        {
+          "name": "Platform",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Desktop",
+            "Mobile"
+          ]
+        }
+      ],
+      "nestedComponentNames": [
+        "Text Content Heading",
+        "Accordion"
+      ]
+    },
+    {
+      "nodeId": "7:2145",
+      "name": "Page Product",
+      "component": "PulsePageProduct",
+      "source": "Sources/PulseDS/Generated/PulsePageProduct.swift",
+      "template": "code-connect/components/PulsePageProduct.figma.ts",
+      "properties": [
+        {
+          "name": "Column",
+          "type": "SLOT"
+        },
+        {
+          "name": "Platform",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Desktop",
+            "Mobile"
+          ]
+        }
+      ],
+      "nestedComponentNames": [
+        "Text Heading",
+        "Tag",
+        "Text Price",
+        "Text",
+        "Select Field",
+        "Button",
+        "Accordion",
+        "Icon Button"
+      ]
+    },
+    {
+      "nodeId": "7:2306",
+      "name": "Page Product Results",
+      "component": "PulsePageProductResults",
+      "source": "Sources/PulseDS/Generated/PulsePageProductResults.swift",
+      "template": "code-connect/components/PulsePageProductResults.figma.ts",
+      "properties": [
+        {
+          "name": "Slot",
+          "type": "SLOT"
+        },
+        {
+          "name": "Card Grid",
+          "type": "SLOT"
+        },
+        {
+          "name": "Platform",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Desktop",
+            "Mobile"
+          ]
+        }
+      ],
+      "nestedComponentNames": [
+        "Text",
+        "Tag",
+        "Checkbox Group",
+        "Slider Field",
+        "Search",
+        "Tag Toggle Group",
+        "Product Info Card",
+        "Icon Button"
+      ]
+    },
+    {
+      "nodeId": "7:2624",
+      "name": "Page Newsletter",
+      "component": "PulsePageNewsletter",
+      "source": "Sources/PulseDS/Generated/PulsePageNewsletter.swift",
+      "template": "code-connect/components/PulsePageNewsletter.figma.ts",
+      "properties": [
+        {
+          "name": "Platform",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Desktop",
+            "Mobile"
+          ]
+        }
+      ],
+      "nestedComponentNames": [
+        "Text Content Heading",
+        "Form Newsletter"
+      ]
+    },
+    {
+      "nodeId": "7:2663",
+      "name": "Panel Image Content",
+      "component": "PulsePanelImageContent",
+      "source": "Sources/PulseDS/Generated/PulsePanelImageContent.swift",
+      "template": "code-connect/components/PulsePanelImageContent.figma.ts",
+      "properties": [
+        {
+          "name": "Text Content Flow",
+          "type": "SLOT"
+        },
+        {
+          "name": "Platform",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Desktop",
+            "Mobile"
+          ]
+        }
+      ],
+      "nestedComponentNames": [
+        "Text Content Heading",
+        "Text"
+      ]
+    },
+    {
+      "nodeId": "7:2684",
+      "name": "Panel Image Content Reverse",
+      "component": "PulsePanelImageContentReverse",
+      "source": "Sources/PulseDS/Generated/PulsePanelImageContentReverse.swift",
+      "template": "code-connect/components/PulsePanelImageContentReverse.figma.ts",
+      "properties": [
+        {
+          "name": "Text Content Flow",
+          "type": "SLOT"
+        },
+        {
+          "name": "Platform",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Desktop",
+            "Mobile"
+          ]
+        }
+      ],
+      "nestedComponentNames": [
+        "Text Content Heading",
+        "Text"
+      ]
+    },
+    {
+      "nodeId": "7:2705",
+      "name": "Panel Image",
+      "component": "PulsePanelImage",
+      "source": "Sources/PulseDS/Generated/PulsePanelImage.swift",
+      "template": "code-connect/components/PulsePanelImage.figma.ts",
+      "properties": [
+        {
+          "name": "Platform",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Desktop",
+            "Mobile"
+          ]
+        }
+      ],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "7:2710",
+      "name": "Panel Image Double",
+      "component": "PulsePanelImageDouble",
+      "source": "Sources/PulseDS/Generated/PulsePanelImageDouble.swift",
+      "template": "code-connect/components/PulsePanelImageDouble.figma.ts",
+      "properties": [
+        {
+          "name": "Platform",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Desktop",
+            "Mobile"
+          ]
+        }
+      ],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "7:2717",
+      "name": "Hero Basic",
+      "component": "PulseHeroBasic",
+      "source": "Sources/PulseDS/Generated/PulseHeroBasic.swift",
+      "template": "code-connect/components/PulseHeroBasic.figma.ts",
+      "properties": [
+        {
+          "name": "Platform",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Desktop",
+            "Mobile"
+          ]
+        }
+      ],
+      "nestedComponentNames": [
+        "Text Content Title"
+      ]
+    },
+    {
+      "nodeId": "7:2726",
+      "name": "Hero Actions",
+      "component": "PulseHeroActions",
+      "source": "Sources/PulseDS/Generated/PulseHeroActions.swift",
+      "template": "code-connect/components/PulseHeroActions.figma.ts",
+      "properties": [
+        {
+          "name": "Platform",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Desktop",
+            "Mobile"
+          ]
+        }
+      ],
+      "nestedComponentNames": [
+        "Text Content Title",
+        "Button Group"
+      ]
+    },
+    {
+      "nodeId": "7:2758",
+      "name": "Hero Newsletter",
+      "component": "PulseHeroNewsletter",
+      "source": "Sources/PulseDS/Generated/PulseHeroNewsletter.swift",
+      "template": "code-connect/components/PulseHeroNewsletter.figma.ts",
+      "properties": [
+        {
+          "name": "Platform",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Desktop",
+            "Mobile"
+          ]
+        }
+      ],
+      "nestedComponentNames": [
+        "Text Content Title",
+        "Form Newsletter"
+      ]
+    },
+    {
+      "nodeId": "7:2789",
+      "name": "Hero Form",
+      "component": "PulseHeroForm",
+      "source": "Sources/PulseDS/Generated/PulseHeroForm.swift",
+      "template": "code-connect/components/PulseHeroForm.figma.ts",
+      "properties": [
+        {
+          "name": "Platform",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Desktop",
+            "Mobile"
+          ]
+        }
+      ],
+      "nestedComponentNames": [
+        "Text Content Title",
+        "Form Contact"
+      ]
+    },
+    {
+      "nodeId": "7:2888",
+      "name": "Hero Image",
+      "component": "PulseHeroImage",
+      "source": "Sources/PulseDS/Generated/PulseHeroImage.swift",
+      "template": "code-connect/components/PulseHeroImage.figma.ts",
+      "properties": [
+        {
+          "name": "Platform",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Desktop",
+            "Mobile"
+          ]
+        }
+      ],
+      "nestedComponentNames": [
+        "Text Content Title",
+        "Button Group"
+      ]
+    },
+    {
+      "nodeId": "7:2915",
+      "name": "Hero (Slot)",
+      "component": "PulseHeroSlot",
+      "source": "Sources/PulseDS/Generated/PulseHeroSlot.swift",
+      "template": "code-connect/components/PulseHeroSlot.figma.ts",
+      "properties": [
+        {
+          "name": "Slot",
+          "type": "SLOT"
+        },
+        {
+          "name": "Platform",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Desktop",
+            "Mobile"
+          ]
+        }
+      ],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "7:2920",
+      "name": "Footer",
+      "component": "PulseFooter",
+      "source": "Sources/PulseDS/Generated/PulseFooter.swift",
+      "template": "code-connect/components/PulseFooter.figma.ts",
+      "properties": [
+        {
+          "name": "Slot",
+          "type": "SLOT"
+        },
+        {
+          "name": "Title",
+          "type": "SLOT"
+        },
+        {
+          "name": "Platform",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Desktop",
+            "Mobile"
+          ]
+        }
+      ],
+      "nestedComponentNames": [
+        "Text Link List"
+      ]
+    },
+    {
+      "nodeId": "7:3080",
+      "name": "AI Chatbot",
+      "component": "PulseAIChatbot",
+      "source": "Sources/PulseDS/Generated/PulseAIChatbot.swift",
+      "template": "code-connect/components/PulseAIChatbot.figma.ts",
+      "properties": [
+        {
+          "name": "Device",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Desktop",
+            "Mobile"
+          ]
+        }
+      ],
+      "nestedComponentNames": [
+        "AI Sidebar",
+        "AI -> Conversation",
+        "AI Chat Box"
+      ]
+    },
+    {
+      "nodeId": "7:3217",
+      "name": "Header",
+      "component": "PulseHeader",
+      "source": "Sources/PulseDS/Generated/PulseHeader.swift",
+      "template": "code-connect/components/PulseHeader.figma.ts",
+      "properties": [
+        {
+          "name": "Platform",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Desktop",
+            "Mobile"
+          ]
+        },
+        {
+          "name": "State",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Open",
+            "Default"
+          ]
+        }
+      ],
+      "nestedComponentNames": [
+        "Navigation Pill List",
+        "Header Auth",
+        "Icon Button"
+      ]
+    },
+    {
+      "nodeId": "7:3311",
+      "name": "Header Auth",
+      "component": "PulseHeaderAuth",
+      "source": "Sources/PulseDS/Generated/PulseHeaderAuth.swift",
+      "template": "code-connect/components/PulseHeaderAuth.figma.ts",
+      "properties": [
+        {
+          "name": "State",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Logged In",
+            "Logged Out",
+            "Logged In - Hover"
+          ]
+        }
+      ],
+      "nestedComponentNames": [
+        "Button",
+        "Avatar",
+        "Chevron down"
+      ]
+    },
+    {
+      "nodeId": "12:186",
+      "name": "_Component Annotation",
+      "component": "PulseComponentAnnotation",
+      "source": "Sources/PulseDS/Generated/PulseComponentAnnotation.swift",
+      "template": "code-connect/components/PulseComponentAnnotation.figma.ts",
+      "properties": [
+        {
+          "name": "Direction",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Right",
+            "Top",
+            "Bottom",
+            "Left"
+          ]
+        },
+        {
+          "name": "Type",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Group",
+            "Primary",
+            "Secondary"
+          ]
+        }
+      ],
+      "nestedComponentNames": []
+    },
+    {
+      "nodeId": "12:206",
+      "name": "_Component Note",
+      "component": "PulseComponentNote",
+      "source": "Sources/PulseDS/Generated/PulseComponentNote.swift",
+      "template": "code-connect/components/PulseComponentNote.figma.ts",
+      "properties": [
+        {
+          "name": "Show Note Taker",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Title",
+          "type": "TEXT"
+        },
+        {
+          "name": "Type",
+          "type": "VARIANT",
+          "variantOptions": [
+            "Documentation",
+            "Annotation"
+          ]
+        }
+      ],
+      "nestedComponentNames": [
+        "Edit 3",
+        "Avatar Block"
+      ]
+    },
+    {
+      "nodeId": "12:207",
+      "name": ".Slot",
+      "component": "PulseSlot",
+      "source": "Sources/PulseDS/Generated/PulseSlot.swift",
+      "template": "code-connect/components/PulseSlot.figma.ts",
+      "properties": [],
+      "nestedComponentNames": []
+    }
+  ],
+  "uiCount": 129,
+  "iconRecords": 1722,
+  "iconTypes": 287,
+  "total": 1851
+}

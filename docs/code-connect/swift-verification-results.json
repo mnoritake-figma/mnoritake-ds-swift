@@ -1,0 +1,559 @@
+{
+  "date": "2026-12-01",
+  "phase": "post-cli-publication",
+  "designAndMappings": [
+    {
+      "status": "fulfilled",
+      "value": {
+        "test": "map-default",
+        "tool": "mcp__codex_apps__figma_get_code_connect_map",
+        "args": {
+          "fileKey": "KvZojcUkOfHSSBIixVHjbg",
+          "sessionId": "950f7f57-c9a0-43e6-87d3-2f80b63ab022",
+          "nodeId": "7:890"
+        },
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"7:890\":{\"componentName\":\"Text\",\"source\":\"src/ui/primitives/Text/Text.tsx\",\"version\":\"unknown\",\"hasTemplate\":true,\"snippetImports\":[\"import { Text } from \\\"primitives\\\"\"],\"snippetNestedFunctions\":[],\"snippet\":\"<Text>Text</Text>\"}}"
+            }
+          ],
+          "structuredContent": null,
+          "isError": false
+        }
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "test": "map-React",
+        "tool": "mcp__codex_apps__figma_get_code_connect_map",
+        "args": {
+          "fileKey": "KvZojcUkOfHSSBIixVHjbg",
+          "sessionId": "950f7f57-c9a0-43e6-87d3-2f80b63ab022",
+          "nodeId": "7:890",
+          "codeConnectLabel": "React"
+        },
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"7:890\":{\"componentName\":\"Text\",\"source\":\"src/ui/primitives/Text/Text.tsx\",\"version\":\"unknown\",\"hasTemplate\":true,\"snippetImports\":[\"import { Text } from \\\"primitives\\\"\"],\"snippetNestedFunctions\":[],\"snippet\":\"<Text>Text</Text>\"}}"
+            }
+          ],
+          "structuredContent": null,
+          "isError": false
+        }
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "test": "map-SwiftUI",
+        "tool": "mcp__codex_apps__figma_get_code_connect_map",
+        "args": {
+          "fileKey": "KvZojcUkOfHSSBIixVHjbg",
+          "sessionId": "950f7f57-c9a0-43e6-87d3-2f80b63ab022",
+          "nodeId": "7:890",
+          "codeConnectLabel": "SwiftUI"
+        },
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"7:890\":{\"componentName\":\"PulseText\",\"source\":\"https://github.com/mnoritake-figma/mnoritake-ds-swift/blob/main/Sources/PulseDS/PulseText.swift\",\"version\":\"unknown\",\"label\":\"SwiftUI\",\"hasTemplate\":true,\"snippetImports\":[\"import PulseDS\"],\"snippetNestedFunctions\":[],\"snippet\":\"PulseText(\\\"Text\\\")\"}}"
+            }
+          ],
+          "structuredContent": null,
+          "isError": false
+        }
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "test": "design-0",
+        "tool": "mcp__codex_apps__figma_get_design_context",
+        "args": {
+          "fileKey": "KvZojcUkOfHSSBIixVHjbg",
+          "sessionId": "950f7f57-c9a0-43e6-87d3-2f80b63ab022",
+          "nodeId": "7:2669",
+          "skillNames": "figma-design-to-code",
+          "excludeScreenshot": true
+        },
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "import { Text } from \"primitives\"\n\nexport default function Text() {\n  return (\n    <CodeConnectSnippet data-node-id=\"7:2669\" data-name=\"Text\">\n      <Text>Excepteur efficient emerging, minim veniam anim aute carefully curated Ginza conversation exquisite perfect nostrud nisi intricate Content. Qui international first-class nulla ut. Punctual adipisicing, essential lovely queen tempor eiusmod irure. Exclusive izakaya charming Scandinavian impeccable aute quality of life soft power pariatur Melbourne occaecat discerning. Qui wardrobe aliquip, et Porter destination Toto remarkable officia Helsinki excepteur Basset hound. Zürich sleepy perfect consectetur.</Text>\n    </CodeConnectSnippet>\n  );\n}"
+            },
+            {
+              "type": "text",
+              "text": "SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.\n1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens\n2. Convert React syntax to the target framework/library\n3. Transform all Tailwind classes to the target styling system while preserving exact visual design\n4. Follow the project's existing patterns and conventions\nDO NOT install any Tailwind as a dependency unless the user instructs you to do so.\n"
+            },
+            {
+              "type": "text",
+              "text": "Node ids have been added to the code as data attributes, e.g. `data-node-id=\"1:2\"`."
+            },
+            {
+              "type": "text",
+              "text": "These styles are contained in the design: Body Base: Font(family: \"var(--pulse-typography-body-font-family)\", style: Regular, size: var(--pulse-typography-body-size-medium), weight: var(--pulse-typography-body-font-weight-regular), lineHeight: 1.399999976158142, letterSpacing: 0)."
+            },
+            {
+              "type": "text",
+              "text": "If the node is connected to a code component in the users codebase via Code Connect, the connected component will be included in the final markup wrapped in a CodeConnectSnippet element, with relevant imports at the top of the file. There are two formats: 1. Single snippet: <CodeConnectSnippet data-snippet-language=\"React\"><TitleComponent>Hello World</TitleComponent></CodeConnectSnippet> 2. Multiple options: <CodeConnectSnippet data-snippet-language=\"React\" options={[<Button variant=\"primary\" />, <Button variant=\"secondary\" />]} /> IMPORTANT: the CodeConnectSnippet wrapper element should not be part of the final code. For the options format, choose the single most appropriate option to use in your implementation. The source of the code component will be in the import path, e.g. import {ComponentName } from 'path/to/component'; IMPORTANT: the import path may not be relative/may point to a URL, so you should search for the component in the codebase and MUST use it if possible."
+            },
+            {
+              "type": "text",
+              "text": "Component descriptions: The following components have usage descriptions or documentation links defined in Figma. These descriptions provide important context about the intended usage, best practices, and any constraints for each component. Follow these guidelines when implementing or using these components.\n\n## Text\n**Node ID:** 7:890\n\nPULSE: inherited from Simple Design System. Original variants, properties and geometry retained. Use PULSE color modes and shared tokens."
+            },
+            {
+              "type": "text",
+              "text": "The generated code contains image and SVG URL constants, e.g. const image = 'https://www.figma.com/api/mcp/asset/550e8400-e29b-41d4-a716-446655440000.png'. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources."
+            }
+          ],
+          "structuredContent": null,
+          "isError": false
+        }
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "test": "design-1",
+        "tool": "mcp__codex_apps__figma_get_design_context",
+        "args": {
+          "fileKey": "KvZojcUkOfHSSBIixVHjbg",
+          "sessionId": "950f7f57-c9a0-43e6-87d3-2f80b63ab022",
+          "nodeId": "7:2669",
+          "skillNames": "figma-design-to-code",
+          "excludeScreenshot": true,
+          "clientFrameworks": "React"
+        },
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "import { Text } from \"primitives\"\n\nexport default function Text() {\n  return (\n    <CodeConnectSnippet data-node-id=\"7:2669\" data-name=\"Text\">\n      <Text>Excepteur efficient emerging, minim veniam anim aute carefully curated Ginza conversation exquisite perfect nostrud nisi intricate Content. Qui international first-class nulla ut. Punctual adipisicing, essential lovely queen tempor eiusmod irure. Exclusive izakaya charming Scandinavian impeccable aute quality of life soft power pariatur Melbourne occaecat discerning. Qui wardrobe aliquip, et Porter destination Toto remarkable officia Helsinki excepteur Basset hound. Zürich sleepy perfect consectetur.</Text>\n    </CodeConnectSnippet>\n  );\n}"
+            },
+            {
+              "type": "text",
+              "text": "SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.\n1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens\n2. Convert React syntax to the target framework/library\n3. Transform all Tailwind classes to the target styling system while preserving exact visual design\n4. Follow the project's existing patterns and conventions\nDO NOT install any Tailwind as a dependency unless the user instructs you to do so.\n"
+            },
+            {
+              "type": "text",
+              "text": "Node ids have been added to the code as data attributes, e.g. `data-node-id=\"1:2\"`."
+            },
+            {
+              "type": "text",
+              "text": "These styles are contained in the design: Body Base: Font(family: \"var(--pulse-typography-body-font-family)\", style: Regular, size: var(--pulse-typography-body-size-medium), weight: var(--pulse-typography-body-font-weight-regular), lineHeight: 1.399999976158142, letterSpacing: 0)."
+            },
+            {
+              "type": "text",
+              "text": "If the node is connected to a code component in the users codebase via Code Connect, the connected component will be included in the final markup wrapped in a CodeConnectSnippet element, with relevant imports at the top of the file. There are two formats: 1. Single snippet: <CodeConnectSnippet data-snippet-language=\"React\"><TitleComponent>Hello World</TitleComponent></CodeConnectSnippet> 2. Multiple options: <CodeConnectSnippet data-snippet-language=\"React\" options={[<Button variant=\"primary\" />, <Button variant=\"secondary\" />]} /> IMPORTANT: the CodeConnectSnippet wrapper element should not be part of the final code. For the options format, choose the single most appropriate option to use in your implementation. The source of the code component will be in the import path, e.g. import {ComponentName } from 'path/to/component'; IMPORTANT: the import path may not be relative/may point to a URL, so you should search for the component in the codebase and MUST use it if possible."
+            },
+            {
+              "type": "text",
+              "text": "Component descriptions: The following components have usage descriptions or documentation links defined in Figma. These descriptions provide important context about the intended usage, best practices, and any constraints for each component. Follow these guidelines when implementing or using these components.\n\n## Text\n**Node ID:** 7:890\n\nPULSE: inherited from Simple Design System. Original variants, properties and geometry retained. Use PULSE color modes and shared tokens."
+            },
+            {
+              "type": "text",
+              "text": "The generated code contains image and SVG URL constants, e.g. const image = 'https://www.figma.com/api/mcp/asset/550e8400-e29b-41d4-a716-446655440000.png'. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources."
+            }
+          ],
+          "structuredContent": null,
+          "isError": false
+        }
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "test": "design-2",
+        "tool": "mcp__codex_apps__figma_get_design_context",
+        "args": {
+          "fileKey": "KvZojcUkOfHSSBIixVHjbg",
+          "sessionId": "950f7f57-c9a0-43e6-87d3-2f80b63ab022",
+          "nodeId": "7:2669",
+          "skillNames": "figma-design-to-code",
+          "excludeScreenshot": true,
+          "clientFrameworks": "SwiftUI",
+          "clientLanguages": "swift"
+        },
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "import PulseDS\n\nexport default function Text() {\n  return (\n    <CodeConnectSnippet data-node-id=\"7:2669\" data-name=\"Text\" data-snippet-language=\"SwiftUI\">\n      PulseText(\"Excepteur efficient emerging, minim veniam anim aute carefully curated Ginza conversation exquisite perfect nostrud nisi intricate Content. Qui international first-class nulla ut. Punctual adipisicing, essential lovely queen tempor eiusmod irure. Exclusive izakaya charming Scandinavian impeccable aute quality of life soft power pariatur Melbourne occaecat discerning. Qui wardrobe aliquip, et Porter destination Toto remarkable officia Helsinki excepteur Basset hound. Zürich sleepy perfect consectetur.\")\n    </CodeConnectSnippet>\n  );\n}"
+            },
+            {
+              "type": "text",
+              "text": "SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.\n1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens\n2. Convert React syntax to the target framework/library\n3. Transform all Tailwind classes to the target styling system while preserving exact visual design\n4. Follow the project's existing patterns and conventions\nDO NOT install any Tailwind as a dependency unless the user instructs you to do so.\n"
+            },
+            {
+              "type": "text",
+              "text": "Node ids have been added to the code as data attributes, e.g. `data-node-id=\"1:2\"`."
+            },
+            {
+              "type": "text",
+              "text": "These styles are contained in the design: Body Base: Font(family: \"var(--pulse-typography-body-font-family)\", style: Regular, size: var(--pulse-typography-body-size-medium), weight: var(--pulse-typography-body-font-weight-regular), lineHeight: 1.399999976158142, letterSpacing: 0)."
+            },
+            {
+              "type": "text",
+              "text": "If the node is connected to a code component in the users codebase via Code Connect, the connected component will be included in the final markup wrapped in a CodeConnectSnippet element, with relevant imports at the top of the file. There are two formats: 1. Single snippet: <CodeConnectSnippet data-snippet-language=\"React\"><TitleComponent>Hello World</TitleComponent></CodeConnectSnippet> 2. Multiple options: <CodeConnectSnippet data-snippet-language=\"React\" options={[<Button variant=\"primary\" />, <Button variant=\"secondary\" />]} /> IMPORTANT: the CodeConnectSnippet wrapper element should not be part of the final code. For the options format, choose the single most appropriate option to use in your implementation. The source of the code component will be in the import path, e.g. import {ComponentName } from 'path/to/component'; IMPORTANT: the import path may not be relative/may point to a URL, so you should search for the component in the codebase and MUST use it if possible."
+            },
+            {
+              "type": "text",
+              "text": "Component descriptions: The following components have usage descriptions or documentation links defined in Figma. These descriptions provide important context about the intended usage, best practices, and any constraints for each component. Follow these guidelines when implementing or using these components.\n\n## Text\n**Node ID:** 7:890\n\nPULSE: inherited from Simple Design System. Original variants, properties and geometry retained. Use PULSE color modes and shared tokens."
+            },
+            {
+              "type": "text",
+              "text": "The generated code contains image and SVG URL constants, e.g. const image = 'https://www.figma.com/api/mcp/asset/550e8400-e29b-41d4-a716-446655440000.png'. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources."
+            }
+          ],
+          "structuredContent": null,
+          "isError": false
+        }
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "test": "design-3",
+        "tool": "mcp__codex_apps__figma_get_design_context",
+        "args": {
+          "fileKey": "KvZojcUkOfHSSBIixVHjbg",
+          "sessionId": "950f7f57-c9a0-43e6-87d3-2f80b63ab022",
+          "nodeId": "7:2669",
+          "skillNames": "figma-design-to-code",
+          "excludeScreenshot": true,
+          "clientLanguages": "swift"
+        },
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "export default function Text() {\n  return (\n    <div className=\"content-stretch flex items-start relative size-full\" data-node-id=\"7:2669\" data-name=\"Text\">\n      <p className=\"[word-break:break-word] flex-[1_0_0] font-[family-name:var(--pulse-typography-body-font-family,'Inter:Regular')] font-[var(--pulse-typography-body-font-weight-regular,400)] leading-[1.4] min-w-px not-italic relative text-[color:var(--pulse-color-text-default-default,white)] text-[length:var(--pulse-typography-body-size-medium,16px)] whitespace-pre-wrap\" data-node-id=\"I7:2669;2087:8469\">{`Excepteur efficient emerging, minim veniam anim aute carefully curated Ginza conversation exquisite perfect nostrud nisi intricate Content. Qui  international first-class nulla ut. Punctual adipisicing, essential lovely queen tempor eiusmod irure. Exclusive izakaya charming Scandinavian impeccable aute quality of life soft power pariatur Melbourne occaecat discerning. Qui wardrobe aliquip, et Porter destination Toto remarkable officia Helsinki excepteur Basset hound. Zürich sleepy perfect consectetur.`}</p>\n    </div>\n  );\n}"
+            },
+            {
+              "type": "text",
+              "text": "SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.\n1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens\n2. Convert React syntax to the target framework/library\n3. Transform all Tailwind classes to the target styling system while preserving exact visual design\n4. Follow the project's existing patterns and conventions\nDO NOT install any Tailwind as a dependency unless the user instructs you to do so.\n"
+            },
+            {
+              "type": "text",
+              "text": "Node ids have been added to the code as data attributes, e.g. `data-node-id=\"1:2\"`."
+            },
+            {
+              "type": "text",
+              "text": "These styles are contained in the design: Body Base: Font(family: \"var(--pulse-typography-body-font-family)\", style: Regular, size: var(--pulse-typography-body-size-medium), weight: var(--pulse-typography-body-font-weight-regular), lineHeight: 1.399999976158142, letterSpacing: 0)."
+            },
+            {
+              "type": "text",
+              "text": "Component descriptions: The following components have usage descriptions or documentation links defined in Figma. These descriptions provide important context about the intended usage, best practices, and any constraints for each component. Follow these guidelines when implementing or using these components.\n\n## Text\n**Node ID:** 7:890\n\nPULSE: inherited from Simple Design System. Original variants, properties and geometry retained. Use PULSE color modes and shared tokens."
+            },
+            {
+              "type": "text",
+              "text": "The generated code contains image and SVG URL constants, e.g. const image = 'https://www.figma.com/api/mcp/asset/550e8400-e29b-41d4-a716-446655440000.png'. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources."
+            },
+            {
+              "type": "text",
+              "text": "Node “Text” (7:2669): No Code Connect mapping labelled “swift” was found. Available labels: “React”, “SwiftUI”."
+            },
+            {
+              "type": "text",
+              "text": "Provide a matching label to retrieve the associated Code Connect mapping for this node."
+            }
+          ],
+          "structuredContent": null,
+          "isError": false
+        }
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "test": "design-4",
+        "tool": "mcp__codex_apps__figma_get_design_context",
+        "args": {
+          "fileKey": "KvZojcUkOfHSSBIixVHjbg",
+          "sessionId": "950f7f57-c9a0-43e6-87d3-2f80b63ab022",
+          "nodeId": "7:2669",
+          "skillNames": "figma-design-to-code",
+          "excludeScreenshot": true,
+          "clientFrameworks": "swiftui",
+          "clientLanguages": "swift"
+        },
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "import PulseDS\n\nexport default function Text() {\n  return (\n    <CodeConnectSnippet data-node-id=\"7:2669\" data-name=\"Text\" data-snippet-language=\"SwiftUI\">\n      PulseText(\"Excepteur efficient emerging, minim veniam anim aute carefully curated Ginza conversation exquisite perfect nostrud nisi intricate Content. Qui international first-class nulla ut. Punctual adipisicing, essential lovely queen tempor eiusmod irure. Exclusive izakaya charming Scandinavian impeccable aute quality of life soft power pariatur Melbourne occaecat discerning. Qui wardrobe aliquip, et Porter destination Toto remarkable officia Helsinki excepteur Basset hound. Zürich sleepy perfect consectetur.\")\n    </CodeConnectSnippet>\n  );\n}"
+            },
+            {
+              "type": "text",
+              "text": "SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.\n1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens\n2. Convert React syntax to the target framework/library\n3. Transform all Tailwind classes to the target styling system while preserving exact visual design\n4. Follow the project's existing patterns and conventions\nDO NOT install any Tailwind as a dependency unless the user instructs you to do so.\n"
+            },
+            {
+              "type": "text",
+              "text": "Node ids have been added to the code as data attributes, e.g. `data-node-id=\"1:2\"`."
+            },
+            {
+              "type": "text",
+              "text": "These styles are contained in the design: Body Base: Font(family: \"var(--pulse-typography-body-font-family)\", style: Regular, size: var(--pulse-typography-body-size-medium), weight: var(--pulse-typography-body-font-weight-regular), lineHeight: 1.399999976158142, letterSpacing: 0)."
+            },
+            {
+              "type": "text",
+              "text": "If the node is connected to a code component in the users codebase via Code Connect, the connected component will be included in the final markup wrapped in a CodeConnectSnippet element, with relevant imports at the top of the file. There are two formats: 1. Single snippet: <CodeConnectSnippet data-snippet-language=\"React\"><TitleComponent>Hello World</TitleComponent></CodeConnectSnippet> 2. Multiple options: <CodeConnectSnippet data-snippet-language=\"React\" options={[<Button variant=\"primary\" />, <Button variant=\"secondary\" />]} /> IMPORTANT: the CodeConnectSnippet wrapper element should not be part of the final code. For the options format, choose the single most appropriate option to use in your implementation. The source of the code component will be in the import path, e.g. import {ComponentName } from 'path/to/component'; IMPORTANT: the import path may not be relative/may point to a URL, so you should search for the component in the codebase and MUST use it if possible."
+            },
+            {
+              "type": "text",
+              "text": "Component descriptions: The following components have usage descriptions or documentation links defined in Figma. These descriptions provide important context about the intended usage, best practices, and any constraints for each component. Follow these guidelines when implementing or using these components.\n\n## Text\n**Node ID:** 7:890\n\nPULSE: inherited from Simple Design System. Original variants, properties and geometry retained. Use PULSE color modes and shared tokens."
+            },
+            {
+              "type": "text",
+              "text": "The generated code contains image and SVG URL constants, e.g. const image = 'https://www.figma.com/api/mcp/asset/550e8400-e29b-41d4-a716-446655440000.png'. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources."
+            }
+          ],
+          "structuredContent": null,
+          "isError": false
+        }
+      }
+    }
+  ],
+  "existingCodeLayer": [
+    {
+      "status": "fulfilled",
+      "value": {
+        "test": "code-layer-final-default",
+        "args": {
+          "fileKey": "KvZojcUkOfHSSBIixVHjbg",
+          "sessionId": "950f7f57-c9a0-43e6-87d3-2f80b63ab022",
+          "nodeId": "67:18722",
+          "excludeScreenshot": true,
+          "skillNames": "figma-design-to-code"
+        },
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "This contains the resource links for all the source files in the code layer. Start with App.tsx to understand the code, if it exists."
+            },
+            {
+              "type": "resource_link",
+              "uri": "file://figma/code-layer/source/KvZojcUkOfHSSBIixVHjbg/67%3A18722/src/App.tsx",
+              "name": "src/App.tsx",
+              "mimeType": "text/plain"
+            },
+            {
+              "type": "resource_link",
+              "uri": "file://figma/code-layer/source/KvZojcUkOfHSSBIixVHjbg/67%3A18722/src/main.tsx",
+              "name": "src/main.tsx",
+              "mimeType": "text/plain"
+            },
+            {
+              "type": "resource_link",
+              "uri": "file://figma/code-layer/source/KvZojcUkOfHSSBIixVHjbg/67%3A18722/package.json",
+              "name": "package.json",
+              "mimeType": "text/plain"
+            },
+            {
+              "type": "resource_link",
+              "uri": "file://figma/code-layer/source/KvZojcUkOfHSSBIixVHjbg/67%3A18722/index.html",
+              "name": "index.html",
+              "mimeType": "text/plain"
+            },
+            {
+              "type": "resource_link",
+              "uri": "file://figma/code-layer/source/KvZojcUkOfHSSBIixVHjbg/67%3A18722/public/favicon.svg",
+              "name": "public/favicon.svg",
+              "mimeType": "image/svg+xml"
+            },
+            {
+              "type": "resource_link",
+              "uri": "file://figma/code-layer/source/KvZojcUkOfHSSBIixVHjbg/67%3A18722/src/index.css",
+              "name": "src/index.css",
+              "mimeType": "text/plain"
+            },
+            {
+              "type": "resource_link",
+              "uri": "file://figma/code-layer/source/KvZojcUkOfHSSBIixVHjbg/67%3A18722/src/vite-env.d.ts",
+              "name": "src/vite-env.d.ts",
+              "mimeType": "text/plain"
+            },
+            {
+              "type": "resource_link",
+              "uri": "file://figma/code-layer/source/KvZojcUkOfHSSBIixVHjbg/67%3A18722/tsconfig.json",
+              "name": "tsconfig.json",
+              "mimeType": "text/plain"
+            },
+            {
+              "type": "resource_link",
+              "uri": "file://figma/code-layer/source/KvZojcUkOfHSSBIixVHjbg/67%3A18722/vite.config.ts",
+              "name": "vite.config.ts",
+              "mimeType": "text/plain"
+            }
+          ],
+          "structuredContent": null,
+          "isError": false
+        }
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "test": "code-layer-final-React",
+        "args": {
+          "fileKey": "KvZojcUkOfHSSBIixVHjbg",
+          "sessionId": "950f7f57-c9a0-43e6-87d3-2f80b63ab022",
+          "nodeId": "67:18722",
+          "excludeScreenshot": true,
+          "skillNames": "figma-design-to-code",
+          "clientFrameworks": "React"
+        },
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "This contains the resource links for all the source files in the code layer. Start with App.tsx to understand the code, if it exists."
+            },
+            {
+              "type": "resource_link",
+              "uri": "file://figma/code-layer/source/KvZojcUkOfHSSBIixVHjbg/67%3A18722/src/App.tsx",
+              "name": "src/App.tsx",
+              "mimeType": "text/plain"
+            },
+            {
+              "type": "resource_link",
+              "uri": "file://figma/code-layer/source/KvZojcUkOfHSSBIixVHjbg/67%3A18722/src/main.tsx",
+              "name": "src/main.tsx",
+              "mimeType": "text/plain"
+            },
+            {
+              "type": "resource_link",
+              "uri": "file://figma/code-layer/source/KvZojcUkOfHSSBIixVHjbg/67%3A18722/package.json",
+              "name": "package.json",
+              "mimeType": "text/plain"
+            },
+            {
+              "type": "resource_link",
+              "uri": "file://figma/code-layer/source/KvZojcUkOfHSSBIixVHjbg/67%3A18722/index.html",
+              "name": "index.html",
+              "mimeType": "text/plain"
+            },
+            {
+              "type": "resource_link",
+              "uri": "file://figma/code-layer/source/KvZojcUkOfHSSBIixVHjbg/67%3A18722/public/favicon.svg",
+              "name": "public/favicon.svg",
+              "mimeType": "image/svg+xml"
+            },
+            {
+              "type": "resource_link",
+              "uri": "file://figma/code-layer/source/KvZojcUkOfHSSBIixVHjbg/67%3A18722/src/index.css",
+              "name": "src/index.css",
+              "mimeType": "text/plain"
+            },
+            {
+              "type": "resource_link",
+              "uri": "file://figma/code-layer/source/KvZojcUkOfHSSBIixVHjbg/67%3A18722/src/vite-env.d.ts",
+              "name": "src/vite-env.d.ts",
+              "mimeType": "text/plain"
+            },
+            {
+              "type": "resource_link",
+              "uri": "file://figma/code-layer/source/KvZojcUkOfHSSBIixVHjbg/67%3A18722/tsconfig.json",
+              "name": "tsconfig.json",
+              "mimeType": "text/plain"
+            },
+            {
+              "type": "resource_link",
+              "uri": "file://figma/code-layer/source/KvZojcUkOfHSSBIixVHjbg/67%3A18722/vite.config.ts",
+              "name": "vite.config.ts",
+              "mimeType": "text/plain"
+            }
+          ],
+          "structuredContent": null,
+          "isError": false
+        }
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "test": "code-layer-final-SwiftUI",
+        "args": {
+          "fileKey": "KvZojcUkOfHSSBIixVHjbg",
+          "sessionId": "950f7f57-c9a0-43e6-87d3-2f80b63ab022",
+          "nodeId": "67:18722",
+          "excludeScreenshot": true,
+          "skillNames": "figma-design-to-code",
+          "clientFrameworks": "SwiftUI"
+        },
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "This contains the resource links for all the source files in the code layer. Start with App.tsx to understand the code, if it exists."
+            },
+            {
+              "type": "resource_link",
+              "uri": "file://figma/code-layer/source/KvZojcUkOfHSSBIixVHjbg/67%3A18722/src/App.tsx",
+              "name": "src/App.tsx",
+              "mimeType": "text/plain"
+            },
+            {
+              "type": "resource_link",
+              "uri": "file://figma/code-layer/source/KvZojcUkOfHSSBIixVHjbg/67%3A18722/src/main.tsx",
+              "name": "src/main.tsx",
+              "mimeType": "text/plain"
+            },
+            {
+              "type": "resource_link",
+              "uri": "file://figma/code-layer/source/KvZojcUkOfHSSBIixVHjbg/67%3A18722/package.json",
+              "name": "package.json",
+              "mimeType": "text/plain"
+            },
+            {
+              "type": "resource_link",
+              "uri": "file://figma/code-layer/source/KvZojcUkOfHSSBIixVHjbg/67%3A18722/index.html",
+              "name": "index.html",
+              "mimeType": "text/plain"
+            },
+            {
+              "type": "resource_link",
+              "uri": "file://figma/code-layer/source/KvZojcUkOfHSSBIixVHjbg/67%3A18722/public/favicon.svg",
+              "name": "public/favicon.svg",
+              "mimeType": "image/svg+xml"
+            },
+            {
+              "type": "resource_link",
+              "uri": "file://figma/code-layer/source/KvZojcUkOfHSSBIixVHjbg/67%3A18722/src/index.css",
+              "name": "src/index.css",
+              "mimeType": "text/plain"
+            },
+            {
+              "type": "resource_link",
+              "uri": "file://figma/code-layer/source/KvZojcUkOfHSSBIixVHjbg/67%3A18722/src/vite-env.d.ts",
+              "name": "src/vite-env.d.ts",
+              "mimeType": "text/plain"
+            },
+            {
+              "type": "resource_link",
+              "uri": "file://figma/code-layer/source/KvZojcUkOfHSSBIixVHjbg/67%3A18722/tsconfig.json",
+              "name": "tsconfig.json",
+              "mimeType": "text/plain"
+            },
+            {
+              "type": "resource_link",
+              "uri": "file://figma/code-layer/source/KvZojcUkOfHSSBIixVHjbg/67%3A18722/vite.config.ts",
+              "name": "vite.config.ts",
+              "mimeType": "text/plain"
+            }
+          ],
+          "structuredContent": null,
+          "isError": false
+        }
+      }
+    }
+  ]
+}
