@@ -1,7 +1,7 @@
 import SwiftUI
 
 /// SwiftUI reference counterpart of Figma Icon Button (5:133).
-public struct PulseIconButton: View {
+public struct PulseIconButtonView: View {
     public enum VariantValue: String, CaseIterable {
         case `primary` = "Primary"
         case `neutral` = "Neutral"

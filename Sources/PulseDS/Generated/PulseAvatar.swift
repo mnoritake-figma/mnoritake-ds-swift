@@ -8,7 +8,6 @@ public struct PulseAvatar: View {
     }
     public enum SizeValue: String, CaseIterable {
         case `large` = "Large"
-        case `small` = "Small"
         case `medium` = "Medium"
     }
     public enum ShapeValue: String, CaseIterable {

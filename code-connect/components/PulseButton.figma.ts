@@ -41,7 +41,7 @@ const p3 = String(instance.getBoolean("Has Icon Start"));
 const p4 = swapped("Icon Start");
 const p5 = instance.getEnum("Variant", {"Primary": ".`primary`", "Neutral": ".`neutral`", "Subtle": ".`subtle`"});
 const p6 = instance.getEnum("State", {"Default": ".`default`", "Hover": ".`hover`", "Disabled": ".`disabled`"});
-const p7 = instance.getEnum("Size", {"Medium": ".`medium`", "Small": ".`small`"});
+const p7 = instance.getEnum("Size", {"Medium": ".`medium`"});
 export default {
  id: "PulseButton",
  imports: ["import SwiftUI", "import PulseDS"],
