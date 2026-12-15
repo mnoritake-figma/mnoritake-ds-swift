@@ -1,0 +1,54 @@
+name: Symbol graph (SwiftUI public API)
+
+# main の公開 API を api/PulseDS.symbols.json に保つ。照合役（React リポジトリの毎時の照合、
+# Ubuntu）はこのファイルを読むだけなので、Swift のビルドは macOS のこのジョブだけで済む。
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "Sources/**"
+      - "Package.swift"
+      - "scripts/symbol-graph.sh"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: symbol-graph
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: 公開 API を symbol graph に書き出す
+        run: scripts/symbol-graph.sh
+      - name: 変わっていれば commit する
+        id: commit
+        run: |
+          if git diff --quiet -- api/ && [ -z "$(git status --porcelain -- api/)" ]; then
+            echo "公開 API に変化なし" | tee -a "$GITHUB_STEP_SUMMARY"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "ds-sync[bot]"
+          git config user.email "ds-sync@users.noreply.github.com"
+          git add api/
+          git commit -m "chore(api): update PulseDS symbol graph [skip ci]"
+          git push
+          echo "公開 API が変わったので api/PulseDS.symbols.json を更新" | tee -a "$GITHUB_STEP_SUMMARY"
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+      - name: 照合役に知らせる
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.DS_SYNC_DISPATCH_TOKEN }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "::notice::DS_SYNC_DISPATCH_TOKEN が無いので、照合は次の定期実行に任せます" | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          gh api repos/mnoritake-figma/mnoritake-ds-react/dispatches \
+            -f event_type=ds_sync -f "client_payload[source]=${{ github.repository }}@${{ github.sha }}"
