@@ -3,7 +3,7 @@ import SwiftUI
 /// SwiftUI reference counterpart of Figma Tooltip (7:931).
 public struct PulseTooltip: View {
     public enum PlacementValue: String, CaseIterable {
-        case `top` = "Bottom"
+        case `top` = "Above"
         case `left` = "Left"
         case `right` = "Right"
         case `bottom` = "Bottom"
