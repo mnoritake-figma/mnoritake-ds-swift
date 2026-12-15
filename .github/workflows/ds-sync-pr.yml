@@ -48,8 +48,5 @@ jobs:
           node-version: 22
       - name: 公開 API を symbol graph に書き出す（この PR のコード）
         run: scripts/symbol-graph.sh
-      - name: "一時: PulseTag の symbol graph をログに出す"
-        run: |
-          jq -c '.symbols[] | select(.pathComponents[0]=="PulseTag") | {k:.kind.identifier, p:.pathComponents, id:.identifier.precise, f:((.functionSignature.parameters // []) | map(select(.name=="scheme" or .name=="state")))}' api/PulseDS.symbols.json
       - run: npm ci --prefix .ds-sync-hub/sync
       - run: node .ds-sync-hub/sync/ds-sync.mjs pr-check --platform swift --dir .
