@@ -22,14 +22,17 @@ public struct PulseTag: View {
     private let children: AnyView
     private let textContent: [String]
     private let action: () -> Void
-    public init(`removable`: Bool = true, `label`: String = "Tag", `scheme`: SchemeValue = .`brand`, `state`: StateValue = .`default`, `variant`: VariantValue = .`primary`, children: AnyView = AnyView(EmptyView()), textContent: [String] = [], action: @escaping () -> Void = {}) {
+    private let accessibilityID: String
+    public init(`removable`: Bool = true, `label`: String = "Tag", `scheme`: SchemeValue = .`brand`, `state`: StateValue = .`default`, `variant`: VariantValue = .`primary`, accessibilityID: String, children: AnyView = AnyView(EmptyView()), textContent: [String] = [], action: @escaping () -> Void = {}) {
         self.properties = ["Removable": String(removable), "Label": label, "Scheme": scheme.rawValue, "State": state.rawValue, "Variant": variant.rawValue]
         self.slots = [:]
         self.children = children
         self.textContent = textContent
         self.action = action
+        self.accessibilityID = accessibilityID
     }
     public var body: some View {
         PulseReferenceView(name: "Tag", properties: properties, slots: slots, children: children, textContent: textContent, action: action)
+            .accessibilityIdentifier(accessibilityID)
     }
 }
