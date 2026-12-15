@@ -39,6 +39,26 @@ jobs:
           cache: npm
       - run: npm ci --ignore-scripts
       - run: npm ci --prefix .ds-sync-hub/sync
+      # Sources/PulseDS/Generated/ とテンプレートは生成スクリプトの出力。生成し直して差分が出たら、
+      # 誰かが生成物を手で直したということなので落とす（直すなら入力の docs/code-connect/ を直して生成し直す）。
+      # アイコンは React の SVG から作るので、ここでは作り直さず今のものを使う。
+      - name: 生成物が手で直されていないか
+        run: |
+          python3 scripts/generate-swift-code-connect.py
+          changed="$(git status --porcelain --untracked-files=all -- Sources code-connect figma.config.json docs/code-connect)"
+          if [ -n "$changed" ]; then
+            echo "::error::生成スクリプトの出力と違うファイルがあります。生成物（Sources/PulseDS/Generated/、code-connect/）を手で直さず、入力（docs/code-connect/contexts.json など）を直して生成し直してください"
+            echo "$changed"
+            git diff --stat
+            {
+              echo "### 生成物が手で直されています"
+              echo '```'
+              echo "$changed"
+              echo '```'
+            } >> "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi
+          echo "生成し直しても差分なし" >> "$GITHUB_STEP_SUMMARY"
       - run: npm run codeconnect:validate
         env:
           DS_SYNC_DIR: .ds-sync-hub/sync
