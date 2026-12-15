@@ -13,4 +13,5 @@ FIGMA_ACCESS_TOKEN=... npm run codeconnect:publish
 
 - 意図して出さない Figma のプロパティは `ds-sync.allow.json` に理由と一緒に書く。
 - PR ではテンプレートが Figma のスナップショットと突き合わされ、main より不一致が増えると落ちます。仕組みは [mnoritake-ds-react の sync/](https://github.com/mnoritake-figma/mnoritake-ds-react/tree/main/sync) を参照。
+- コード側は、Swift コンパイラが書き出す公開 API（symbol graph）で、テンプレートが呼ぶ `init` の引数と enum の case があるかを確かめます。`scripts/symbol-graph.sh` が `api/PulseDS.symbols.json` に書き出します（macOS で動かす。CI は `macos-latest`）。main の `api/` は CI が更新するので、手で直さない。
 - 検証の経緯は `docs/code-connect/swift-verification.md`。
