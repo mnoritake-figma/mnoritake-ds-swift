@@ -3,11 +3,11 @@
 [PULSE（Figma）](https://www.figma.com/design/KvZojcUkOfHSSBIixVHjbg) の SwiftUI 版（Swift Package `PulseDS`）と Code Connect テンプレートです。`mnoritake-figma/mnoritake-ds` の `swift/` から分けました。
 
 - 部品テンプレート 129 本（`code-connect/components/`）、アイコン 287 種 × 6 サイズ = 1,722 件（`code-connect/icons/`）。ラベルは `SwiftUI`。
-- Swift のコードとテンプレートは `scripts/generate-swift-code-connect.py` で生成したもの。入力は `docs/code-connect/contexts.json`（Figma から取ったプロパティの記録）。
+- Swift のコードとテンプレートは `scripts/generate-swift-code-connect.py` で生成したもの。入力は `docs/code-connect/contexts.json`（Figma から取ったプロパティの記録）。アイコンの形は React リポジトリの SVG から作るので、アイコンも作り直すときは `--react ../mnoritake-ds-react` を付ける（付けなければ今のアイコンをそのまま使う）。
 
 ```bash
 npm ci
-npm run codeconnect:validate                       # parse と検証。トークン不要
+npm run codeconnect:validate                       # parse と、ds-sync の parse-check（横に mnoritake-ds-react を clone しておく）。トークン不要
 FIGMA_ACCESS_TOKEN=... npm run codeconnect:publish
 ```
 

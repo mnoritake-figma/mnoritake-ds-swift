@@ -1,9 +1,16 @@
 #!/usr/bin/env python3
-"""Generate the SwiftUI reference API and parserless connections from audited Figma metadata."""
-import json,re
+"""Generate the SwiftUI reference API and parserless connections from audited Figma metadata.
+
+Components come from docs/code-connect/{contexts,defaults}.json in this repository.
+Icon geometry comes from the React repository's SVG components, so icons are regenerated only when
+its checkout is given; otherwise the icons already in this repository are kept as they are:
+    python3 scripts/generate-swift-code-connect.py [--react ../mnoritake-ds-react]
+"""
+import json,re,sys
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-DATA=ROOT/'docs/code-connect/swift-all'
+DATA=ROOT/'docs/code-connect'
+REACT=Path(sys.argv[sys.argv.index('--react')+1]).resolve() if '--react' in sys.argv else None
 contexts={k:v['data'][0] for k,v in json.loads((DATA/'contexts.json').read_text()).items()}
 defaults=json.loads((DATA/'defaults.json').read_text())
 SOURCE='https://github.com/mnoritake-figma/mnoritake-ds-swift/blob/main/'
@@ -93,40 +100,45 @@ for nid,d in contexts.items():
  tp='code-connect/components/'+name+'.figma.ts';write(tp,template)
  coverage.append({'nodeId':nid,'name':d['name'],'component':name,'source':sp,'template':tp,'properties':[{k:v for k,v in p.items() if k!='key'} for p in props],'nestedComponentNames':child_names})
 # Icons: reuse the existing repository's vector geometry, never substitute unrelated SF Symbols.
-icons=json.loads((ROOT/'src/figma/icons/Icons.figma.batch.json').read_text())['components']
-geometry={}
-for comp in sorted({i['component'] for i in icons}):
- text=(ROOT/f'src/ui/icons/{comp}.tsx').read_text();paths=[]
- for tag in re.findall(r'<path\b[^>]*>',text):
-  attrs=dict(re.findall(r'(\w+)="([^"]*)"',tag));d=attrs['d'];tokens=re.findall(r'[A-Za-z]|[-+]?(?:\d*\.\d+|\d+\.?\d*)(?:[eE][-+]?\d+)?',d)
-  commands=[];i=0;cmd=None;x=y=0
-  while i<len(tokens):
-   if tokens[i].isalpha():cmd=tokens[i];i+=1
-   if cmd=='Z':commands.append('p.closeSubpath()');cmd=None;continue
-   counts={'M':2,'L':2,'H':1,'V':1,'C':6};assert cmd in counts,(comp,cmd)
-   vals=list(map(float,tokens[i:i+counts[cmd]]));i+=counts[cmd]
-   def pt(a,b):return f'CGPoint(x: {a}, y: {b})'
-   if cmd in ['M','L']:
-    x,y=vals;commands.append(f'p.{"move" if cmd=="M" else "addLine"}(to: {pt(x,y)})');cmd='L' if cmd=='M' else cmd
-   elif cmd=='H':x=vals[0];commands.append(f'p.addLine(to: {pt(x,y)})')
-   elif cmd=='V':y=vals[0];commands.append(f'p.addLine(to: {pt(x,y)})')
-   else:
-    x,y=vals[4:6];commands.append(f'p.addCurve(to: {pt(x,y)}, control1: {pt(*vals[:2])}, control2: {pt(*vals[2:4])})')
-  paths.append((commands,attrs))
- code=['import SwiftUI','',f'public struct Pulse{comp}: View {{','    public var size: CGFloat','    public init(size: CGFloat = 16) { self.size = size }','    public var body: some View {','        Canvas { context, dimensions in','            context.scaleBy(x: dimensions.width / 16, y: dimensions.height / 16)']
- for commands,attrs in paths:
-  code+=['            do {','                var p = Path()']+['                '+c for c in commands]
-  if attrs.get('fill','none')!='none':code+=['                context.fill(p, with: .foreground, style: FillStyle(eoFill: '+str(attrs.get('fillRule')=='evenodd').lower()+'))']
-  if 'stroke' in attrs:code+=['                context.stroke(p, with: .foreground, style: StrokeStyle(lineWidth: '+attrs.get('strokeWidth','1.6')+', lineCap: .round, lineJoin: .round))']
-  code+=['            }']
- code+=['        }','.frame(width: size, height: size)','.clipped()','.accessibilityHidden(true)','    }','}','']
- write(f'Sources/PulseDS/Generated/Pulse{comp}.swift','\n'.join(code))
-write('code-connect/icons/Icons.figma.batch.ts','''import figma from "figma";
+if REACT:
+ icons=json.loads((REACT/'src/figma/icons/Icons.figma.batch.json').read_text())['components']
+ geometry={}
+ for comp in sorted({i['component'] for i in icons}):
+  text=(REACT/f'src/ui/icons/{comp}.tsx').read_text();paths=[]
+  for tag in re.findall(r'<path\b[^>]*>',text):
+   attrs=dict(re.findall(r'(\w+)="([^"]*)"',tag));d=attrs['d'];tokens=re.findall(r'[A-Za-z]|[-+]?(?:\d*\.\d+|\d+\.?\d*)(?:[eE][-+]?\d+)?',d)
+   commands=[];i=0;cmd=None;x=y=0
+   while i<len(tokens):
+    if tokens[i].isalpha():cmd=tokens[i];i+=1
+    if cmd=='Z':commands.append('p.closeSubpath()');cmd=None;continue
+    counts={'M':2,'L':2,'H':1,'V':1,'C':6};assert cmd in counts,(comp,cmd)
+    vals=list(map(float,tokens[i:i+counts[cmd]]));i+=counts[cmd]
+    def pt(a,b):return f'CGPoint(x: {a}, y: {b})'
+    if cmd in ['M','L']:
+     x,y=vals;commands.append(f'p.{"move" if cmd=="M" else "addLine"}(to: {pt(x,y)})');cmd='L' if cmd=='M' else cmd
+    elif cmd=='H':x=vals[0];commands.append(f'p.addLine(to: {pt(x,y)})')
+    elif cmd=='V':y=vals[0];commands.append(f'p.addLine(to: {pt(x,y)})')
+    else:
+     x,y=vals[4:6];commands.append(f'p.addCurve(to: {pt(x,y)}, control1: {pt(*vals[:2])}, control2: {pt(*vals[2:4])})')
+   paths.append((commands,attrs))
+  code=['import SwiftUI','',f'public struct Pulse{comp}: View {{','    public var size: CGFloat','    public init(size: CGFloat = 16) { self.size = size }','    public var body: some View {','        Canvas { context, dimensions in','            context.scaleBy(x: dimensions.width / 16, y: dimensions.height / 16)']
+  for commands,attrs in paths:
+   code+=['            do {','                var p = Path()']+['                '+c for c in commands]
+   if attrs.get('fill','none')!='none':code+=['                context.fill(p, with: .foreground, style: FillStyle(eoFill: '+str(attrs.get('fillRule')=='evenodd').lower()+'))']
+   if 'stroke' in attrs:code+=['                context.stroke(p, with: .foreground, style: StrokeStyle(lineWidth: '+attrs.get('strokeWidth','1.6')+', lineCap: .round, lineJoin: .round))']
+   code+=['            }']
+  code+=['        }','.frame(width: size, height: size)','.clipped()','.accessibilityHidden(true)','    }','}','']
+  write(f'Sources/PulseDS/Generated/Pulse{comp}.swift','\n'.join(code))
+ write('code-connect/icons/Icons.figma.batch.ts','''import figma from "figma";
 const component = figma.batch.component;
 const size = figma.batch.size;
 export default { id: component, imports: ["import SwiftUI", "import PulseDS"], example: figma.code`${component}(size: ${size})`, metadata: { nestable: true } };
 ''')
-write('code-connect/icons/Icons.figma.batch.json',json.dumps({'templateFile':'./Icons.figma.batch.ts','components':[{'url':i['url'].replace('<FIGMA_ICONS_BASE>','https://www.figma.com/design/KvZojcUkOfHSSBIixVHjbg'),'component':'Pulse'+i['component'],'source':SOURCE+'Sources/PulseDS/Generated/Pulse'+i['component']+'.swift','size':i['size']} for i in icons]},indent=2)+'\n')
+ write('code-connect/icons/Icons.figma.batch.json',json.dumps({'templateFile':'./Icons.figma.batch.ts','components':[{'url':i['url'].replace('<FIGMA_ICONS_BASE>','https://www.figma.com/design/KvZojcUkOfHSSBIixVHjbg'),'component':'Pulse'+i['component'],'source':SOURCE+'Sources/PulseDS/Generated/Pulse'+i['component']+'.swift','size':i['size']} for i in icons]},indent=2)+'\n')
+else:
+ # Keep the icons as generated; read them back for the coverage numbers.
+ print('icons: --react が無いので、今のアイコン（code-connect/icons/）をそのまま使う')
+ icons=[{'component':c['component'][len('Pulse'):],'size':c['size']} for c in json.loads((ROOT/'code-connect/icons/Icons.figma.batch.json').read_text())['components']]
 write('figma.config.json',json.dumps({'codeConnect':{'include':['code-connect/components/**/*.figma.ts','code-connect/icons/*.figma.batch.json'],'language':'swift','label':'SwiftUI'}},indent=2)+'\n')
 write('docs/code-connect/coverage.json',json.dumps({'components':coverage,'uiCount':len(coverage),'iconRecords':len(icons),'iconTypes':len({i['component'] for i in icons}),'total':len(coverage)+len(icons)},ensure_ascii=False,indent=2)+'\n')
 for old in ['Sources/PulseDS/PulseText.swift','code-connect/PulseText.figma.ts']:

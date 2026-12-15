@@ -13,11 +13,25 @@ if [ -z "$src" ]; then
   exit 1
 fi
 
-# 差分が出ないように並びを固定し、実行環境ごとに変わる場所の情報（絶対パス）を落とす
+# 照合に要る部分（型・init・enum の case・typealias）だけを残し、並びを固定する。
+# ドキュメントコメント、可用性、ソースの場所（実行環境ごとの絶対パス）などは落とす。
 mkdir -p api
 jq -S '
-  del(.symbols[].location)
-  | .symbols |= sort_by(.identifier.precise)
-  | .relationships |= sort_by(.source, .kind, .target)
+  {
+    metadata: { formatVersion: .metadata.formatVersion, generator: .metadata.generator },
+    module: { name: .module.name },
+    symbols: [
+      .symbols[]
+      | select(.kind.identifier | IN("swift.struct", "swift.class", "swift.enum", "swift.actor", "swift.typealias", "swift.enum.case", "swift.init"))
+      | {
+          kind: { identifier: .kind.identifier },
+          identifier: { precise: .identifier.precise },
+          pathComponents,
+          accessLevel
+        }
+        + (if .kind.identifier == "swift.init" then { functionSignature: { parameters: (.functionSignature.parameters // []) } } else {} end)
+        + (if .kind.identifier == "swift.typealias" then { declarationFragments } else {} end)
+    ] | sort_by(.identifier.precise)
+  }
 ' "$src" > api/PulseDS.symbols.json
 echo "api/PulseDS.symbols.json: $(jq '.symbols | length' api/PulseDS.symbols.json) symbols"

@@ -8,14 +8,37 @@ on:
 permissions:
   contents: read
 
+# 公式 CLI の parse が通るか、そして parse の結果（公開される接続）が ds-sync の読んだリポジトリと
+# 合っているか（数・重複・ラベル・リンク先）を ds-sync の parse-check で確かめる。
+
 jobs:
   validate:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      # 照合役と同時に変える PR は、React リポジトリに同じ名前のブランチを出す。あればそちらを使う
+      - name: 照合役の対になるブランチを探す
+        id: hub
+        env:
+          BRANCH: ${{ github.head_ref }}
+        run: |
+          ref=main
+          if [ -n "$BRANCH" ] && git ls-remote --exit-code --heads https://github.com/mnoritake-figma/mnoritake-ds-react "$BRANCH" >/dev/null 2>&1; then
+            ref="$BRANCH"
+          fi
+          echo "ref=$ref" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        with:
+          repository: mnoritake-figma/mnoritake-ds-react
+          ref: ${{ steps.hub.outputs.ref }}
+          path: .ds-sync-hub
+          sparse-checkout: sync
       - uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: npm
       - run: npm ci --ignore-scripts
+      - run: npm ci --prefix .ds-sync-hub/sync
       - run: npm run codeconnect:validate
+        env:
+          DS_SYNC_DIR: .ds-sync-hub/sync
