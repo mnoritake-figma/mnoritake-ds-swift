@@ -48,5 +48,5 @@ jobs:
           node-version: 22
       - name: 公開 API を symbol graph に書き出す（この PR のコード）
         run: scripts/symbol-graph.sh
-      - run: npm ci --prefix .ds-sync-hub/sync
-      - run: node .ds-sync-hub/sync/ds-sync.mjs pr-check --platform swift --dir .
+      - run: npm ci --prefix .ds-sync-hub/sync --ignore-scripts --no-audit --no-fund
+      - run: node .ds-sync-hub/sync/ds-sync.mjs pr-check --platform swift --dir . --baseline-repo .ds-sync-hub --baseline-ref origin/main

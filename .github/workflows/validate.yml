@@ -38,7 +38,7 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci --ignore-scripts
-      - run: npm ci --prefix .ds-sync-hub/sync
+      - run: npm ci --prefix .ds-sync-hub/sync --ignore-scripts --no-audit --no-fund
       # Sources/PulseDS/Generated/ とテンプレートは生成スクリプトの出力。生成し直して差分が出たら、
       # 誰かが生成物を手で直したということなので落とす（直すなら入力の docs/code-connect/ を直して生成し直す）。
       # アイコンは React の SVG から作るので、ここでは作り直さず今のものを使う。
