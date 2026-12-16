@@ -16,21 +16,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      # 照合役と同時に変える PR は、React リポジトリに同じ名前のブランチを出す。あればそちらを使う
-      - name: 照合役の対になるブランチを探す
-        id: hub
-        env:
-          BRANCH: ${{ github.head_ref }}
-        run: |
-          ref=main
-          if [ -n "$BRANCH" ] && git ls-remote --exit-code --heads https://github.com/mnoritake-figma/mnoritake-ds-react "$BRANCH" >/dev/null 2>&1; then
-            ref="$BRANCH"
-          fi
-          echo "ref=$ref" >> "$GITHUB_OUTPUT"
+      # 合否を決める照合は、いつも照合役の main（mnoritake-ds-react の main の sync/）で行う。
+      # 照合役に同じ名前のブランチがあっても使わない（React に判定を緩めたブランチを置くだけで、
+      # この PR が通ってしまうため）。同じ名前のブランチは、照合役自身のテスト（React の
+      # ds-sync-test.yml・ds-sync-swift-test.yml）でだけ、このリポジトリの対になるブランチと組み合わせる。
+      # 照合役と同時に変える変更は、先に照合役の PR を main に入れてから、このリポジトリの PR を通す。
       - uses: actions/checkout@v4
         with:
           repository: mnoritake-figma/mnoritake-ds-react
-          ref: ${{ steps.hub.outputs.ref }}
+          ref: main
           path: .ds-sync-hub
           sparse-checkout: sync
       - uses: actions/setup-node@v4
