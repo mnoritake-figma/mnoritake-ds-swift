@@ -1,6 +1,6 @@
 import SwiftUI
 
-/// SwiftUI reference counterpart of Figma Text Heading (7:894).
+/// SwiftUI reference counterpart of Figma Text Heading (279:119).
 public struct PulseTextHeading: View {
     private let properties: [String: String]
     private let slots: [String: AnyView]

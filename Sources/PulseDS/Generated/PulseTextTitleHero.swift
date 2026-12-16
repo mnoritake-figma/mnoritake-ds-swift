@@ -1,6 +1,6 @@
 import SwiftUI
 
-/// SwiftUI reference counterpart of Figma Text Title Hero (7:900).
+/// SwiftUI reference counterpart of Figma Text Title Hero (279:5007).
 public struct PulseTextTitleHero: View {
     private let properties: [String: String]
     private let slots: [String: AnyView]

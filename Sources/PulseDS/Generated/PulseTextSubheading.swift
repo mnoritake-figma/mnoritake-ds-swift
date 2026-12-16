@@ -1,6 +1,6 @@
 import SwiftUI
 
-/// SwiftUI reference counterpart of Figma Text Subheading (7:892).
+/// SwiftUI reference counterpart of Figma Text Subheading (279:93).
 public struct PulseTextSubheading: View {
     private let properties: [String: String]
     private let slots: [String: AnyView]
