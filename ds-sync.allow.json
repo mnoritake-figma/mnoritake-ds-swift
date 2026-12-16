@@ -193,6 +193,7 @@
     }
   },
   "Card Grid Content List": {
+    "Variant": "背景の種類（Subtle / Neutral / Stroke）。Swift の部品（Sources/PulseDS/Generated、docs/code-connect/contexts.json から生成）に、この引数がまだ無い。生成元を Figma に合わせて作り直し、macOS の CI で symbol graph を作り直すまで許容する",
     "$code": {
       "textContent": {
         "category": "code-only",
@@ -201,6 +202,7 @@
     }
   },
   "Card Grid Icon": {
+    "Variant": "背景の種類（Subtle / Neutral / Stroke）。Swift の部品（Sources/PulseDS/Generated、docs/code-connect/contexts.json から生成）に、この引数がまだ無い。生成元を Figma に合わせて作り直し、macOS の CI で symbol graph を作り直すまで許容する",
     "$code": {
       "textContent": {
         "category": "code-only",
@@ -209,6 +211,7 @@
     }
   },
   "Card Grid Image": {
+    "Variant": "背景の種類（Subtle / Neutral / Stroke）。Swift の部品（Sources/PulseDS/Generated、docs/code-connect/contexts.json から生成）に、この引数がまだ無い。生成元を Figma に合わせて作り直し、macOS の CI で symbol graph を作り直すまで許容する",
     "$code": {
       "textContent": {
         "category": "code-only",
@@ -217,6 +220,7 @@
     }
   },
   "Card Grid Pricing": {
+    "Variant": "背景の種類（Subtle / Neutral / Stroke）。Swift の部品（Sources/PulseDS/Generated、docs/code-connect/contexts.json から生成）に、この引数がまだ無い。生成元を Figma に合わせて作り直し、macOS の CI で symbol graph を作り直すまで許容する",
     "$code": {
       "textContent": {
         "category": "code-only",
@@ -225,6 +229,7 @@
     }
   },
   "Card Grid Reviews": {
+    "Variant": "背景の種類（Subtle / Neutral / Stroke）。Swift の部品（Sources/PulseDS/Generated、docs/code-connect/contexts.json から生成）に、この引数がまだ無い。生成元を Figma に合わせて作り直し、macOS の CI で symbol graph を作り直すまで許容する",
     "$code": {
       "textContent": {
         "category": "code-only",
@@ -233,6 +238,7 @@
     }
   },
   "Card Grid Testimonials": {
+    "Variant": "背景の種類（Subtle / Neutral / Stroke）。Swift の部品（Sources/PulseDS/Generated、docs/code-connect/contexts.json から生成）に、この引数がまだ無い。生成元を Figma に合わせて作り直し、macOS の CI で symbol graph を作り直すまで許容する",
     "$code": {
       "textContent": {
         "category": "code-only",
@@ -241,6 +247,8 @@
     }
   },
   "Checkbox Field": {
+    "Has Error": "エラー表示の有無。Swift の部品（Sources/PulseDS/Generated、docs/code-connect/contexts.json から生成）に、この引数がまだ無い。生成元を Figma に合わせて作り直し、macOS の CI で symbol graph を作り直すまで許容する",
+    "Error": "エラー表示の文言。Swift の部品（Sources/PulseDS/Generated、docs/code-connect/contexts.json から生成）に、この引数がまだ無い。生成元を Figma に合わせて作り直し、macOS の CI で symbol graph を作り直すまで許容する",
     "$code": {
       "children": {
         "category": "code-only",
@@ -253,6 +261,12 @@
     }
   },
   "Checkbox Group": {
+    "Has Label": "見出しの有無。Swift の部品（Sources/PulseDS/Generated、docs/code-connect/contexts.json から生成）に、この引数がまだ無い。生成元を Figma に合わせて作り直し、macOS の CI で symbol graph を作り直すまで許容する",
+    "Label": "見出しの文言。Swift の部品（Sources/PulseDS/Generated、docs/code-connect/contexts.json から生成）に、この引数がまだ無い。生成元を Figma に合わせて作り直し、macOS の CI で symbol graph を作り直すまで許容する",
+    "Has Description": "補足の有無。Swift の部品（Sources/PulseDS/Generated、docs/code-connect/contexts.json から生成）に、この引数がまだ無い。生成元を Figma に合わせて作り直し、macOS の CI で symbol graph を作り直すまで許容する",
+    "Description": "補足の文言。Swift の部品（Sources/PulseDS/Generated、docs/code-connect/contexts.json から生成）に、この引数がまだ無い。生成元を Figma に合わせて作り直し、macOS の CI で symbol graph を作り直すまで許容する",
+    "Has Error": "エラー表示の有無。Swift の部品（Sources/PulseDS/Generated、docs/code-connect/contexts.json から生成）に、この引数がまだ無い。生成元を Figma に合わせて作り直し、macOS の CI で symbol graph を作り直すまで許容する",
+    "Error": "エラー表示の文言。Swift の部品（Sources/PulseDS/Generated、docs/code-connect/contexts.json から生成）に、この引数がまだ無い。生成元を Figma に合わせて作り直し、macOS の CI で symbol graph を作り直すまで許容する",
     "$code": {
       "textContent": {
         "category": "code-only",
@@ -641,6 +655,7 @@
     }
   },
   "Page Accordion": {
+    "Variant": "背景の種類（Subtle / Neutral / Stroke）。Swift の部品（Sources/PulseDS/Generated、docs/code-connect/contexts.json から生成）に、この引数がまだ無い。生成元を Figma に合わせて作り直し、macOS の CI で symbol graph を作り直すまで許容する",
     "$code": {
       "textContent": {
         "category": "code-only",
@@ -649,6 +664,7 @@
     }
   },
   "Page Newsletter": {
+    "Variant": "背景の種類（Subtle / Neutral / Stroke）。Swift の部品（Sources/PulseDS/Generated、docs/code-connect/contexts.json から生成）に、この引数がまだ無い。生成元を Figma に合わせて作り直し、macOS の CI で symbol graph を作り直すまで許容する",
     "$code": {
       "textContent": {
         "category": "code-only",
@@ -657,6 +673,7 @@
     }
   },
   "Page Product": {
+    "Variant": "背景の種類（Subtle / Neutral / Stroke）。Swift の部品（Sources/PulseDS/Generated、docs/code-connect/contexts.json から生成）に、この引数がまだ無い。生成元を Figma に合わせて作り直し、macOS の CI で symbol graph を作り直すまで許容する",
     "$code": {
       "textContent": {
         "category": "code-only",
@@ -665,6 +682,7 @@
     }
   },
   "Page Product Results": {
+    "Variant": "背景の種類（Subtle / Neutral / Stroke）。Swift の部品（Sources/PulseDS/Generated、docs/code-connect/contexts.json から生成）に、この引数がまだ無い。生成元を Figma に合わせて作り直し、macOS の CI で symbol graph を作り直すまで許容する",
     "$code": {
       "textContent": {
         "category": "code-only",
@@ -789,6 +807,8 @@
     }
   },
   "Radio Field": {
+    "Has Error": "エラー表示の有無。Swift の部品（Sources/PulseDS/Generated、docs/code-connect/contexts.json から生成）に、この引数がまだ無い。生成元を Figma に合わせて作り直し、macOS の CI で symbol graph を作り直すまで許容する",
+    "Error": "エラー表示の文言。Swift の部品（Sources/PulseDS/Generated、docs/code-connect/contexts.json から生成）に、この引数がまだ無い。生成元を Figma に合わせて作り直し、macOS の CI で symbol graph を作り直すまで許容する",
     "$code": {
       "children": {
         "category": "code-only",
@@ -801,6 +821,12 @@
     }
   },
   "Radio Group": {
+    "Has Label": "見出しの有無。Swift の部品（Sources/PulseDS/Generated、docs/code-connect/contexts.json から生成）に、この引数がまだ無い。生成元を Figma に合わせて作り直し、macOS の CI で symbol graph を作り直すまで許容する",
+    "Label": "見出しの文言。Swift の部品（Sources/PulseDS/Generated、docs/code-connect/contexts.json から生成）に、この引数がまだ無い。生成元を Figma に合わせて作り直し、macOS の CI で symbol graph を作り直すまで許容する",
+    "Has Description": "補足の有無。Swift の部品（Sources/PulseDS/Generated、docs/code-connect/contexts.json から生成）に、この引数がまだ無い。生成元を Figma に合わせて作り直し、macOS の CI で symbol graph を作り直すまで許容する",
+    "Description": "補足の文言。Swift の部品（Sources/PulseDS/Generated、docs/code-connect/contexts.json から生成）に、この引数がまだ無い。生成元を Figma に合わせて作り直し、macOS の CI で symbol graph を作り直すまで許容する",
+    "Has Error": "エラー表示の有無。Swift の部品（Sources/PulseDS/Generated、docs/code-connect/contexts.json から生成）に、この引数がまだ無い。生成元を Figma に合わせて作り直し、macOS の CI で symbol graph を作り直すまで許容する",
+    "Error": "エラー表示の文言。Swift の部品（Sources/PulseDS/Generated、docs/code-connect/contexts.json から生成）に、この引数がまだ無い。生成元を Figma に合わせて作り直し、macOS の CI で symbol graph を作り直すまで許容する",
     "$code": {
       "textContent": {
         "category": "code-only",
@@ -841,6 +867,9 @@
     }
   },
   "Slider Field": {
+    "Has Thumb Labels": "つまみの読み上げ用ラベルの有無。Swift の部品（Sources/PulseDS/Generated、docs/code-connect/contexts.json から生成）に、この引数がまだ無い。生成元を Figma に合わせて作り直し、macOS の CI で symbol graph を作り直すまで許容する",
+    "Thumb Start Label": "始点のつまみの読み上げ用ラベル。Swift の部品（Sources/PulseDS/Generated、docs/code-connect/contexts.json から生成）に、この引数がまだ無い。生成元を Figma に合わせて作り直し、macOS の CI で symbol graph を作り直すまで許容する",
+    "Thumb End Label": "終点のつまみの読み上げ用ラベル。Swift の部品（Sources/PulseDS/Generated、docs/code-connect/contexts.json から生成）に、この引数がまだ無い。生成元を Figma に合わせて作り直し、macOS の CI で symbol graph を作り直すまで許容する",
     "$code": {
       "children": {
         "category": "code-only",
@@ -861,6 +890,8 @@
     }
   },
   "Switch Field": {
+    "Has Error": "エラー表示の有無。Swift の部品（Sources/PulseDS/Generated、docs/code-connect/contexts.json から生成）に、この引数がまだ無い。生成元を Figma に合わせて作り直し、macOS の CI で symbol graph を作り直すまで許容する",
+    "Error": "エラー表示の文言。Swift の部品（Sources/PulseDS/Generated、docs/code-connect/contexts.json から生成）に、この引数がまだ無い。生成元を Figma に合わせて作り直し、macOS の CI で symbol graph を作り直すまで許容する",
     "$code": {
       "children": {
         "category": "code-only",
@@ -1141,6 +1172,7 @@
     }
   },
   "Textarea Field": {
+    "Resizable": "利用者がサイズを変えられるか。Swift の部品（Sources/PulseDS/Generated、docs/code-connect/contexts.json から生成）に、この引数がまだ無い。生成元を Figma に合わせて作り直し、macOS の CI で symbol graph を作り直すまで許容する",
     "$code": {
       "children": {
         "category": "code-only",
