@@ -7,7 +7,6 @@ public struct PulseTag: View {
         case `neutral` = "Neutral"
         case `positive` = "Positive"
         case `danger` = "Danger"
-        case `warning` = "Warning"
     }
     public enum StateValue: String, CaseIterable {
         case `default` = "Default"
