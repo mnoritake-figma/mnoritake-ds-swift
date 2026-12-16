@@ -1,6 +1,6 @@
 import SwiftUI
 
-/// SwiftUI reference counterpart of Figma Text Title Page (7:898).
+/// SwiftUI reference counterpart of Figma Text Title Page (279:5000).
 public struct PulseTextTitlePage: View {
     private let properties: [String: String]
     private let slots: [String: AnyView]

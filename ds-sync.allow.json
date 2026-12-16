@@ -575,6 +575,7 @@
     }
   },
   "Menu Heading": {
+    "Line Clamp": "表示する行数の制限（None / 1 / 2 / 3。Figma では Truncate text と Max lines で表す）。Swift の部品（Sources/PulseDS/Generated、docs/code-connect/contexts.json から生成）に、この引数がまだ無い。生成元を Figma に合わせて作り直し、macOS の CI で symbol graph を作り直すまで許容する",
     "$code": {
       "textContent": {
         "category": "code-only",
@@ -964,6 +965,8 @@
     }
   },
   "Text": {
+    "Line Clamp": "表示する行数の制限（None / 1 / 2 / 3。Figma では Truncate text と Max lines で表す）。Swift の部品（Sources/PulseDS/Generated、docs/code-connect/contexts.json から生成）に、この引数がまだ無い。生成元を Figma に合わせて作り直し、macOS の CI で symbol graph を作り直すまで許容する",
+    "Line Height": "行の高さ（Body / Single。Single は Single Line のテキストスタイルで行の高さ 100%）。Swift の部品（Sources/PulseDS/Generated、docs/code-connect/contexts.json から生成）に、この引数がまだ無い。生成元を Figma に合わせて作り直し、macOS の CI で symbol graph を作り直すまで許容する",
     "$code": {
       "children": {
         "category": "code-only",
@@ -1024,6 +1027,7 @@
     }
   },
   "Text Heading": {
+    "Line Clamp": "表示する行数の制限（None / 1 / 2 / 3。Figma では Truncate text と Max lines で表す）。Swift の部品（Sources/PulseDS/Generated、docs/code-connect/contexts.json から生成）に、この引数がまだ無い。生成元を Figma に合わせて作り直し、macOS の CI で symbol graph を作り直すまで許容する",
     "$code": {
       "children": {
         "category": "code-only",
@@ -1100,6 +1104,8 @@
     }
   },
   "Text Small": {
+    "Line Clamp": "表示する行数の制限（None / 1 / 2 / 3。Figma では Truncate text と Max lines で表す）。Swift の部品（Sources/PulseDS/Generated、docs/code-connect/contexts.json から生成）に、この引数がまだ無い。生成元を Figma に合わせて作り直し、macOS の CI で symbol graph を作り直すまで許容する",
+    "Line Height": "行の高さ（Body / Single。Single は Single Line のテキストスタイルで行の高さ 100%）。Swift の部品（Sources/PulseDS/Generated、docs/code-connect/contexts.json から生成）に、この引数がまだ無い。生成元を Figma に合わせて作り直し、macOS の CI で symbol graph を作り直すまで許容する",
     "$code": {
       "children": {
         "category": "code-only",
@@ -1112,6 +1118,7 @@
     }
   },
   "Text Strong": {
+    "Line Clamp": "表示する行数の制限（None / 1 / 2 / 3。Figma では Truncate text と Max lines で表す）。Swift の部品（Sources/PulseDS/Generated、docs/code-connect/contexts.json から生成）に、この引数がまだ無い。生成元を Figma に合わせて作り直し、macOS の CI で symbol graph を作り直すまで許容する",
     "$code": {
       "children": {
         "category": "code-only",
@@ -1124,6 +1131,7 @@
     }
   },
   "Text Subheading": {
+    "Line Clamp": "表示する行数の制限（None / 1 / 2 / 3。Figma では Truncate text と Max lines で表す）。Swift の部品（Sources/PulseDS/Generated、docs/code-connect/contexts.json から生成）に、この引数がまだ無い。生成元を Figma に合わせて作り直し、macOS の CI で symbol graph を作り直すまで許容する",
     "$code": {
       "children": {
         "category": "code-only",
@@ -1136,6 +1144,7 @@
     }
   },
   "Text Subtitle": {
+    "Line Clamp": "表示する行数の制限（None / 1 / 2 / 3。Figma では Truncate text と Max lines で表す）。Swift の部品（Sources/PulseDS/Generated、docs/code-connect/contexts.json から生成）に、この引数がまだ無い。生成元を Figma に合わせて作り直し、macOS の CI で symbol graph を作り直すまで許容する",
     "$code": {
       "children": {
         "category": "code-only",
@@ -1148,6 +1157,7 @@
     }
   },
   "Text Title Hero": {
+    "Line Clamp": "表示する行数の制限（None / 1 / 2 / 3。Figma では Truncate text と Max lines で表す）。Swift の部品（Sources/PulseDS/Generated、docs/code-connect/contexts.json から生成）に、この引数がまだ無い。生成元を Figma に合わせて作り直し、macOS の CI で symbol graph を作り直すまで許容する",
     "$code": {
       "children": {
         "category": "code-only",
@@ -1160,6 +1170,7 @@
     }
   },
   "Text Title Page": {
+    "Line Clamp": "表示する行数の制限（None / 1 / 2 / 3。Figma では Truncate text と Max lines で表す）。Swift の部品（Sources/PulseDS/Generated、docs/code-connect/contexts.json から生成）に、この引数がまだ無い。生成元を Figma に合わせて作り直し、macOS の CI で symbol graph を作り直すまで許容する",
     "$code": {
       "children": {
         "category": "code-only",

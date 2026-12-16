@@ -1,4 +1,4 @@
-// url=https://www.figma.com/design/KvZojcUkOfHSSBIixVHjbg?node-id=7-890
+// url=https://www.figma.com/design/KvZojcUkOfHSSBIixVHjbg?node-id=279-4887
 // source=https://github.com/mnoritake-figma/mnoritake-ds-swift/blob/main/Sources/PulseDS/Generated/PulseText.swift
 // component=PulseText
 import figma from "figma"

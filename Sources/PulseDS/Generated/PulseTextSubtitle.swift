@@ -1,6 +1,6 @@
 import SwiftUI
 
-/// SwiftUI reference counterpart of Figma Text Subtitle (7:896).
+/// SwiftUI reference counterpart of Figma Text Subtitle (279:4993).
 public struct PulseTextSubtitle: View {
     private let properties: [String: String]
     private let slots: [String: AnyView]

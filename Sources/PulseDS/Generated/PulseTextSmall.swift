@@ -1,6 +1,6 @@
 import SwiftUI
 
-/// SwiftUI reference counterpart of Figma Text Small (7:880).
+/// SwiftUI reference counterpart of Figma Text Small (279:3549).
 public struct PulseTextSmall: View {
     private let properties: [String: String]
     private let slots: [String: AnyView]

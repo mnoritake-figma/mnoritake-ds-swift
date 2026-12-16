@@ -1,6 +1,6 @@
 import SwiftUI
 
-/// SwiftUI reference counterpart of Figma Menu Heading (7:116).
+/// SwiftUI reference counterpart of Figma Menu Heading (279:8810).
 public struct PulseMenuHeading: View {
     private let properties: [String: String]
     private let slots: [String: AnyView]
